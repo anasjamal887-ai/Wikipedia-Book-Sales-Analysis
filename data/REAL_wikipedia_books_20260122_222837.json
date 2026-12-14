@@ -1,0 +1,3370 @@
+{
+  "metadata": {
+    "source": "Wikipedia - List of best-selling books",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_books",
+    "extraction_date": "2026-01-22T22:28:37.985818",
+    "total_records": 335,
+    "description": "Real book data scraped from Wikipedia"
+  },
+  "statistics": {
+    "sales": {
+      "total_books": 335,
+      "average_sales": 1228.823880597015,
+      "max_sales": 2018.0,
+      "min_sales": 1.0,
+      "total_copies": 411656000000.0
+    }
+  },
+  "books": [
+    {
+      "title": "A Tale of Two Cities",
+      "author": "Charles Dickens",
+      "year": 1859.0,
+      "sales_millions": 1859.0,
+      "language": "Spanish",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.270111"
+    },
+    {
+      "title": "The Little Prince",
+      "author": "Antoine de Saint-Exupéry",
+      "year": 1943.0,
+      "sales_millions": 1943.0,
+      "language": "Italian",
+      "genre": "Fantasy",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.276699"
+    },
+    {
+      "title": "The Alchemist (novel)",
+      "author": "Paulo Coelho",
+      "year": 1988.0,
+      "sales_millions": 1988.0,
+      "language": "Spanish",
+      "genre": "Fantasy",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.277259"
+    },
+    {
+      "title": "Harry Potter and the Philosopher's Stone",
+      "author": "J. K. Rowling",
+      "year": 1997.0,
+      "sales_millions": 1997.0,
+      "language": "Arabic",
+      "genre": "Fantasy",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.277726"
+    },
+    {
+      "title": "And Then There Were None",
+      "author": "Agatha Christie",
+      "year": 1939.0,
+      "sales_millions": 1939.0,
+      "language": "English",
+      "genre": "Mystery",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.278148"
+    },
+    {
+      "title": "Dream of the Red Chamber",
+      "author": "Cao Xueqin",
+      "year": 1791.0,
+      "sales_millions": 1791.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.278567"
+    },
+    {
+      "title": "The Hobbit",
+      "author": "J. R. R. Tolkien",
+      "year": 1937.0,
+      "sales_millions": 1937.0,
+      "language": "Italian",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.279053"
+    },
+    {
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "year": 1865.0,
+      "sales_millions": 1865.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.279485"
+    },
+    {
+      "title": "She: A History of Adventure",
+      "author": "H. Rider Haggard",
+      "year": 1887.0,
+      "sales_millions": 1887.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.282459"
+    },
+    {
+      "title": "The Da Vinci Code",
+      "author": "Dan Brown",
+      "year": 2003.0,
+      "sales_millions": 2003.0,
+      "language": "German",
+      "genre": "Mystery",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.282928"
+    },
+    {
+      "title": "Harry Potter and the Chamber of Secrets",
+      "author": "J. K. Rowling",
+      "year": 1998.0,
+      "sales_millions": 1998.0,
+      "language": "Arabic",
+      "genre": "Fantasy",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.283372"
+    },
+    {
+      "title": "The Catcher in the Rye",
+      "author": "J. D. Salinger",
+      "year": 1951.0,
+      "sales_millions": 1951.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.283773"
+    },
+    {
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "author": "J. K. Rowling",
+      "year": 1999.0,
+      "sales_millions": 1999.0,
+      "language": "Arabic",
+      "genre": "Fantasy",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.284288"
+    },
+    {
+      "title": "Harry Potter and the Goblet of Fire",
+      "author": "J. K. Rowling",
+      "year": 2000.0,
+      "sales_millions": 2000.0,
+      "language": "Arabic",
+      "genre": "Fantasy",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.284982"
+    },
+    {
+      "title": "Harry Potter and the Order of the Phoenix",
+      "author": "J. K. Rowling",
+      "year": 2003.0,
+      "sales_millions": 2003.0,
+      "language": "English",
+      "genre": "Fantasy",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.285362"
+    },
+    {
+      "title": "Harry Potter and the Half-Blood Prince",
+      "author": "J. K. Rowling",
+      "year": 2005.0,
+      "sales_millions": 2005.0,
+      "language": "Arabic",
+      "genre": "Fantasy",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.285613"
+    },
+    {
+      "title": "Harry Potter and the Deathly Hallows",
+      "author": "J. K. Rowling",
+      "year": 2007.0,
+      "sales_millions": 2007.0,
+      "language": "German",
+      "genre": "Fantasy",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.285863"
+    },
+    {
+      "title": "The Bridges of Madison County",
+      "author": "Robert James Waller",
+      "year": 1992.0,
+      "sales_millions": 1992.0,
+      "language": "Spanish",
+      "genre": "Romance",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.286106"
+    },
+    {
+      "title": "One Hundred Years of Solitude",
+      "author": "Gabriel García Márquez",
+      "year": 1967.0,
+      "sales_millions": 1967.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.286963"
+    },
+    {
+      "title": "Lolita",
+      "author": "Vladimir Nabokov",
+      "year": 1955.0,
+      "sales_millions": 1955.0,
+      "language": "Italian",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.287659"
+    },
+    {
+      "title": "Heidi",
+      "author": "Johanna Spyri",
+      "year": 1880.0,
+      "sales_millions": 1880.0,
+      "language": "German",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.288384"
+    },
+    {
+      "title": "The Common Sense Book of Baby and Child Care",
+      "author": "Benjamin Spock",
+      "year": 1946.0,
+      "sales_millions": 1946.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.288903"
+    },
+    {
+      "title": "Anne of Green Gables",
+      "author": "Lucy Maud Montgomery",
+      "year": 1908.0,
+      "sales_millions": 1908.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.289264"
+    },
+    {
+      "title": "Black Beauty",
+      "author": "Anna Sewell",
+      "year": 1877.0,
+      "sales_millions": 1877.0,
+      "language": "English",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.289508"
+    },
+    {
+      "title": "The Name of the Rose",
+      "author": "Umberto Eco",
+      "year": 1980.0,
+      "sales_millions": 1980.0,
+      "language": "German",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.289759"
+    },
+    {
+      "title": "The Eagle Has Landed (novel)",
+      "author": "Jack Higgins",
+      "year": 1975.0,
+      "sales_millions": 1975.0,
+      "language": "German",
+      "genre": "Mystery",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.290014"
+    },
+    {
+      "title": "Watership Down",
+      "author": "Richard Adams",
+      "year": 1972.0,
+      "sales_millions": 1972.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.290315"
+    },
+    {
+      "title": "Shere Hite",
+      "author": "Shere Hite",
+      "year": 1976.0,
+      "sales_millions": 1976.0,
+      "language": "Italian",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.290563"
+    },
+    {
+      "title": "Charlotte's Web",
+      "author": "E. B. White",
+      "year": 1952.0,
+      "sales_millions": 1952.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.291734"
+    },
+    {
+      "title": "The Ginger Man",
+      "author": "J. P. Donleavy",
+      "year": 1955.0,
+      "sales_millions": 1955.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.293335"
+    },
+    {
+      "title": "The Purpose Driven Life",
+      "author": "Rick Warren",
+      "year": 2002.0,
+      "sales_millions": 2002.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.293994"
+    },
+    {
+      "title": "The Tale of Peter Rabbit",
+      "author": "Beatrix Potter",
+      "year": 1902.0,
+      "sales_millions": 1902.0,
+      "language": "Italian",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.297282"
+    },
+    {
+      "title": "Jonathan Livingston Seagull",
+      "author": "Richard Bach",
+      "year": 1970.0,
+      "sales_millions": 1970.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.297740"
+    },
+    {
+      "title": "The Very Hungry Caterpillar",
+      "author": "Eric Carle",
+      "year": 1969.0,
+      "sales_millions": 1969.0,
+      "language": "Arabic",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.298204"
+    },
+    {
+      "title": "A Message to Garcia",
+      "author": "Elbert Hubbard",
+      "year": 1899.0,
+      "sales_millions": 1899.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.298617"
+    },
+    {
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "year": 1960.0,
+      "sales_millions": 1960.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.299012"
+    },
+    {
+      "title": "Flowers in the Attic",
+      "author": "V. C. Andrews",
+      "year": 1979.0,
+      "sales_millions": 1979.0,
+      "language": "English",
+      "genre": "Horror",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.299662"
+    },
+    {
+      "title": "Cosmos (Carl Sagan book)",
+      "author": "Carl Sagan",
+      "year": 1980.0,
+      "sales_millions": 1980.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.301410"
+    },
+    {
+      "title": "Sophie's World",
+      "author": "Jostein Gaarder",
+      "year": 1991.0,
+      "sales_millions": 1991.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.302651"
+    },
+    {
+      "title": "Angels & Demons",
+      "author": "Dan Brown",
+      "year": 2000.0,
+      "sales_millions": 2000.0,
+      "language": "German",
+      "genre": "Mystery",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.304611"
+    },
+    {
+      "title": "The Big Book (Alcoholics Anonymous)",
+      "author": "William Griffith Wilson",
+      "year": 1939.0,
+      "sales_millions": 1939.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.305932"
+    },
+    {
+      "title": "Kane and Abel (novel)",
+      "author": "Jeffrey Archer",
+      "year": 1979.0,
+      "sales_millions": 1979.0,
+      "language": "French",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.306711"
+    },
+    {
+      "title": "Fear of Flying (novel)",
+      "author": "Erica Jong",
+      "year": 1973.0,
+      "sales_millions": 1973.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.307427"
+    },
+    {
+      "title": "How the Steel Was Tempered",
+      "author": "Nikolai Ostrovsky",
+      "year": 1932.0,
+      "sales_millions": 1932.0,
+      "language": "Russian",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.310761"
+    },
+    {
+      "title": "War and Peace",
+      "author": "Leo Tolstoy",
+      "year": 1869.0,
+      "sales_millions": 1869.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.312312"
+    },
+    {
+      "title": "The Adventures of Pinocchio",
+      "author": "Carlo Collodi",
+      "year": 1881.0,
+      "sales_millions": 1881.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.313157"
+    },
+    {
+      "title": "The Diary of a Young Girl",
+      "author": "Anne Frank",
+      "year": 1947.0,
+      "sales_millions": 1947.0,
+      "language": "French",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.314506"
+    },
+    {
+      "title": "Your Erroneous Zones",
+      "author": "Wayne Dyer",
+      "year": 1976.0,
+      "sales_millions": 1976.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.315390"
+    },
+    {
+      "title": "The Thorn Birds",
+      "author": "Colleen McCullough",
+      "year": 1977.0,
+      "sales_millions": 1977.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.317525"
+    },
+    {
+      "title": "The Kite Runner",
+      "author": "Khaled Hosseini",
+      "year": 2003.0,
+      "sales_millions": 2003.0,
+      "language": "Italian",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.318278"
+    },
+    {
+      "title": "Valley of the Dolls (novel)",
+      "author": "Jacqueline Susann",
+      "year": 1966.0,
+      "sales_millions": 1966.0,
+      "language": "Japanese",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.321218"
+    },
+    {
+      "title": "How to Win Friends and Influence People",
+      "author": "Dale Carnegie",
+      "year": 1936.0,
+      "sales_millions": 1936.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.328406"
+    },
+    {
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "year": 1925.0,
+      "sales_millions": 1925.0,
+      "language": "Italian",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.329165"
+    },
+    {
+      "title": "Gone with the Wind (novel)",
+      "author": "Margaret Mitchell",
+      "year": 1936.0,
+      "sales_millions": 1936.0,
+      "language": "Italian",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.329794"
+    },
+    {
+      "title": "Rebecca (novel)",
+      "author": "Daphne du Maurier",
+      "year": 1938.0,
+      "sales_millions": 1938.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.330261"
+    },
+    {
+      "title": "The Revolt of Mamie Stover",
+      "author": "William Bradford Huie",
+      "year": 1951.0,
+      "sales_millions": 1951.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.330739"
+    },
+    {
+      "title": "The Girl with the Dragon Tattoo",
+      "author": "Stieg Larsson",
+      "year": 2005.0,
+      "sales_millions": 2005.0,
+      "language": "Italian",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.331177"
+    },
+    {
+      "title": "The Lost Symbol",
+      "author": "Dan Brown",
+      "year": 2009.0,
+      "sales_millions": 2009.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.331745"
+    },
+    {
+      "title": "The Hunger Games (novel)",
+      "author": "Suzanne Collins",
+      "year": 2008.0,
+      "sales_millions": 2008.0,
+      "language": "Spanish",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.333756"
+    },
+    {
+      "title": "James and the Giant Peach",
+      "author": "Roald Dahl",
+      "year": 1961.0,
+      "sales_millions": 1961.0,
+      "language": "Spanish",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.334484"
+    },
+    {
+      "title": "Ben-Hur: A Tale of the Christ",
+      "author": "Lew Wallace",
+      "year": 1880.0,
+      "sales_millions": 1880.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.335179"
+    },
+    {
+      "title": "The Young Guard (novel)",
+      "author": "Alexander Alexandrovich Fadeyev",
+      "year": 1945.0,
+      "sales_millions": 1945.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.336249"
+    },
+    {
+      "title": "Who Moved My Cheese?",
+      "author": "Spencer Johnson",
+      "year": 1998.0,
+      "sales_millions": 1998.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.336806"
+    },
+    {
+      "title": "A Brief History of Time",
+      "author": "Stephen Hawking",
+      "year": 1988.0,
+      "sales_millions": 1988.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.338576"
+    },
+    {
+      "title": "Paul et Virginie",
+      "author": "Jacques-Henri Bernardin de Saint-Pierre",
+      "year": 1788.0,
+      "sales_millions": 1788.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.339137"
+    },
+    {
+      "title": "Lust for Life (novel)",
+      "author": "Irving Stone",
+      "year": 1934.0,
+      "sales_millions": 1934.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.339581"
+    },
+    {
+      "title": "The Wind in the Willows",
+      "author": "Kenneth Grahame",
+      "year": 1908.0,
+      "sales_millions": 1908.0,
+      "language": "English",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.347525"
+    },
+    {
+      "title": "The 7 Habits of Highly Effective People",
+      "author": "Stephen R. Covey",
+      "year": 1989.0,
+      "sales_millions": 7.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.349194"
+    },
+    {
+      "title": "Totto-Chan: The Little Girl at the Window",
+      "author": "Tetsuko Kuroyanagi",
+      "year": 1981.0,
+      "sales_millions": 1981.0,
+      "language": "Italian",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.350912"
+    },
+    {
+      "title": "Virgin Soil Upturned (novel)",
+      "author": "Mikhail Sholokhov",
+      "year": 1935.0,
+      "sales_millions": 1935.0,
+      "language": "Portuguese",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.351731"
+    },
+    {
+      "title": "The Celestine Prophecy",
+      "author": "James Redfield",
+      "year": 1993.0,
+      "sales_millions": 1993.0,
+      "language": "Spanish",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.352450"
+    },
+    {
+      "title": "The Fault in Our Stars",
+      "author": "John Green",
+      "year": 2012.0,
+      "sales_millions": 2012.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.353558"
+    },
+    {
+      "title": "The Girl on the Train (novel)",
+      "author": "Paula Hawkins",
+      "year": 2015.0,
+      "sales_millions": 2015.0,
+      "language": "English",
+      "genre": "Mystery",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.354482"
+    },
+    {
+      "title": "The Shack (Young novel)",
+      "author": "William P. Young",
+      "year": 2007.0,
+      "sales_millions": 2007.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.355028"
+    },
+    {
+      "title": "Uncle Styopa",
+      "author": "Sergey Mikhalkov",
+      "year": 1936.0,
+      "sales_millions": 1936.0,
+      "language": "Russian",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.355536"
+    },
+    {
+      "title": "The Godfather (novel)",
+      "author": "Mario Puzo",
+      "year": 1969.0,
+      "sales_millions": 1969.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.356083"
+    },
+    {
+      "title": "Love Story (novel)",
+      "author": "Erich Segal",
+      "year": 1970.0,
+      "sales_millions": 1970.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.356711"
+    },
+    {
+      "title": "Catching Fire",
+      "author": "Suzanne Collins",
+      "year": 2009.0,
+      "sales_millions": 2009.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.357273"
+    },
+    {
+      "title": "Mockingjay",
+      "author": "Suzanne Collins",
+      "year": 2010.0,
+      "sales_millions": 2010.0,
+      "language": "Japanese",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.357707"
+    },
+    {
+      "title": "Kitchen (novel)",
+      "author": "Banana Yoshimoto",
+      "year": 1988.0,
+      "sales_millions": 1988.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.358703"
+    },
+    {
+      "title": "Andromeda (novel)",
+      "author": "Ivan Yefremov",
+      "year": 1957.0,
+      "sales_millions": 1957.0,
+      "language": "French",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.366408"
+    },
+    {
+      "title": "Gone Girl (novel)",
+      "author": "Gillian Flynn",
+      "year": 2012.0,
+      "sales_millions": 2012.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.368424"
+    },
+    {
+      "title": "The Bermuda Triangle (book)",
+      "author": "Charles Berlitz",
+      "year": 1974.0,
+      "sales_millions": 1974.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.369172"
+    },
+    {
+      "title": "Things Fall Apart",
+      "author": "Chinua Achebe",
+      "year": 1958.0,
+      "sales_millions": 1958.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.371039"
+    },
+    {
+      "title": "Wolf Totem",
+      "author": "Jiang Rong",
+      "year": 2004.0,
+      "sales_millions": 2004.0,
+      "language": "Spanish",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.372833"
+    },
+    {
+      "title": "The Happy Hooker",
+      "author": "Xaviera Hollander",
+      "year": 1971.0,
+      "sales_millions": 1971.0,
+      "language": "German",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.373607"
+    },
+    {
+      "title": "Jaws (novel)",
+      "author": "Peter Benchley",
+      "year": 1974.0,
+      "sales_millions": 1974.0,
+      "language": "Japanese",
+      "genre": "Mystery",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.374338"
+    },
+    {
+      "title": "Love You Forever",
+      "author": "Robert Munsch",
+      "year": 1986.0,
+      "sales_millions": 1986.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.378021"
+    },
+    {
+      "title": "The Women's Room",
+      "author": "Marilyn French",
+      "year": 1977.0,
+      "sales_millions": 1977.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.383352"
+    },
+    {
+      "title": "What to Expect When You're Expecting",
+      "author": "Arlene EisenbergandHeidi Murkoff",
+      "year": 1984.0,
+      "sales_millions": 1984.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.386723"
+    },
+    {
+      "title": "Adventures of Huckleberry Finn",
+      "author": "Mark Twain",
+      "year": 1885.0,
+      "sales_millions": 1885.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.387465"
+    },
+    {
+      "title": "The Secret Diary of Adrian Mole, Aged 13¾",
+      "author": "Sue Townsend",
+      "year": 1982.0,
+      "sales_millions": 1982.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.389841"
+    },
+    {
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "year": 1813.0,
+      "sales_millions": 1813.0,
+      "language": "German",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.401337"
+    },
+    {
+      "title": "The Kon-Tiki Expedition: By Raft Across the South Seas",
+      "author": "Thor Heyerdahl",
+      "year": 1950.0,
+      "sales_millions": 1950.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.402151"
+    },
+    {
+      "title": "The Good Soldier Švejk",
+      "author": "Jaroslav Hašek",
+      "year": 1923.0,
+      "sales_millions": 1923.0,
+      "language": "Japanese",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.402918"
+    },
+    {
+      "title": "Where the Wild Things Are",
+      "author": "Maurice Sendak",
+      "year": 1963.0,
+      "sales_millions": 1963.0,
+      "language": "Arabic",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.403661"
+    },
+    {
+      "title": "The Power of Positive Thinking",
+      "author": "Norman Vincent Peale",
+      "year": 1952.0,
+      "sales_millions": 1952.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.404332"
+    },
+    {
+      "title": "The Secret (Byrne book)",
+      "author": "Rhonda Byrne",
+      "year": 2006.0,
+      "sales_millions": 2006.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.405060"
+    },
+    {
+      "title": "Dune (novel)",
+      "author": "Frank Herbert",
+      "year": 1965.0,
+      "sales_millions": 1965.0,
+      "language": "French",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.405733"
+    },
+    {
+      "title": "Charlie and the Chocolate Factory",
+      "author": "Roald Dahl",
+      "year": 1964.0,
+      "sales_millions": 1964.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.406379"
+    },
+    {
+      "title": "The Naked Ape",
+      "author": "Desmond Morris",
+      "year": 1968.0,
+      "sales_millions": 1968.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.407058"
+    },
+    {
+      "title": "Kokoro",
+      "author": "Natsume Sōseki",
+      "year": 1914.0,
+      "sales_millions": 1914.0,
+      "language": "Spanish",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.419651"
+    },
+    {
+      "title": "Where the Crawdads Sing",
+      "author": "Delia Owens",
+      "year": 2018.0,
+      "sales_millions": 2018.0,
+      "language": "English",
+      "genre": "Mystery",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.434572"
+    },
+    {
+      "title": "Follow Your Heart (novel)",
+      "author": "Susanna Tamaro",
+      "year": 1994.0,
+      "sales_millions": 1994.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.437725"
+    },
+    {
+      "title": "Matilda (novel)",
+      "author": "Roald Dahl",
+      "year": 1988.0,
+      "sales_millions": 1988.0,
+      "language": "English",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.438625"
+    },
+    {
+      "title": "The Book Thief (book)",
+      "author": "Markus Zusak",
+      "year": 2005.0,
+      "sales_millions": 2005.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.439448"
+    },
+    {
+      "title": "The Horse Whisperer (book)",
+      "author": "Nicholas Evans",
+      "year": 1995.0,
+      "sales_millions": 1995.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.440232"
+    },
+    {
+      "title": "Goodnight Moon",
+      "author": "Margaret Wise Brown",
+      "year": 1947.0,
+      "sales_millions": 1947.0,
+      "language": "Arabic",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.440808"
+    },
+    {
+      "title": "The Neverending Story",
+      "author": "Michael Ende",
+      "year": 1979.0,
+      "sales_millions": 1979.0,
+      "language": "English",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.445893"
+    },
+    {
+      "title": "All the Light We Cannot See",
+      "author": "Anthony Doerr",
+      "year": 2014.0,
+      "sales_millions": 2014.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.448523"
+    },
+    {
+      "title": "Fifty Shades of Grey",
+      "author": "E. L. James",
+      "year": 2011.0,
+      "sales_millions": 2011.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.449791"
+    },
+    {
+      "title": "The Outsiders (novel)",
+      "author": "S. E. Hinton",
+      "year": 1967.0,
+      "sales_millions": 1967.0,
+      "language": "German",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.451260"
+    },
+    {
+      "title": "Guess How Much I Love You",
+      "author": "Sam McBratney",
+      "year": 1994.0,
+      "sales_millions": 1994.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.454047"
+    },
+    {
+      "title": "Shōgun (novel)",
+      "author": "James Clavell",
+      "year": 1975.0,
+      "sales_millions": 1975.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.454834"
+    },
+    {
+      "title": "The Poky Little Puppy",
+      "author": "Janette Sebring Lowrey",
+      "year": 1942.0,
+      "sales_millions": 1942.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.455477"
+    },
+    {
+      "title": "The Pillars of the Earth",
+      "author": "Ken Follett",
+      "year": 1989.0,
+      "sales_millions": 1989.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.456111"
+    },
+    {
+      "title": "Perfume (novel)",
+      "author": "Patrick Süskind",
+      "year": 1985.0,
+      "sales_millions": 1985.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.456745"
+    },
+    {
+      "title": "The Grapes of Wrath",
+      "author": "John Steinbeck",
+      "year": 1939.0,
+      "sales_millions": 1939.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.457381"
+    },
+    {
+      "title": "The Shadow of the Wind",
+      "author": "Carlos Ruiz Zafón",
+      "year": 2001.0,
+      "sales_millions": 2001.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.467295"
+    },
+    {
+      "title": "Interpreter of Maladies",
+      "author": "Jhumpa Lahiri",
+      "year": 2000.0,
+      "sales_millions": 2000.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.468059"
+    },
+    {
+      "title": "Becoming (book)",
+      "author": "Michelle Obama",
+      "year": 2018.0,
+      "sales_millions": 2018.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.468763"
+    },
+    {
+      "title": "The Hitchhiker's Guide to the Galaxy",
+      "author": "Douglas Adams",
+      "year": 1979.0,
+      "sales_millions": 1979.0,
+      "language": "German",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.469250"
+    },
+    {
+      "title": "Tuesdays with Morrie",
+      "author": "Mitch Albom",
+      "year": 1997.0,
+      "sales_millions": 1997.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.470102"
+    },
+    {
+      "title": "God's Little Acre",
+      "author": "Erskine Caldwell",
+      "year": 1933.0,
+      "sales_millions": 1933.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.471171"
+    },
+    {
+      "title": "A Wrinkle in Time",
+      "author": "Madeleine L'Engle",
+      "year": 1962.0,
+      "sales_millions": 1962.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.471785"
+    },
+    {
+      "title": "Long Walk to Freedom",
+      "author": "Nelson Mandela",
+      "year": 1994.0,
+      "sales_millions": 1994.0,
+      "language": "French",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.472428"
+    },
+    {
+      "title": "The Old Man and the Sea",
+      "author": "Ernest Hemingway",
+      "year": 1952.0,
+      "sales_millions": 1952.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.480083"
+    },
+    {
+      "title": "Life After Life (1975 book)",
+      "author": "Raymond Moody",
+      "year": 1975.0,
+      "sales_millions": 1975.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.480791"
+    },
+    {
+      "title": "Momo (novel)",
+      "author": "Michael Ende",
+      "year": 1973.0,
+      "sales_millions": 1973.0,
+      "language": "English",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.481149"
+    },
+    {
+      "title": "Peyton Place (novel)",
+      "author": "Grace Metalious",
+      "year": 1956.0,
+      "sales_millions": 1956.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.481412"
+    },
+    {
+      "title": "The Giver",
+      "author": "Lois Lowry",
+      "year": 1993.0,
+      "sales_millions": 1993.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.481744"
+    },
+    {
+      "title": "Me Before You (novel)",
+      "author": "Jojo Moyes",
+      "year": 2012.0,
+      "sales_millions": 2012.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.482019"
+    },
+    {
+      "title": "Norwegian Wood (novel)",
+      "author": "Haruki Murakami",
+      "year": 1987.0,
+      "sales_millions": 1987.0,
+      "language": "Russian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.483180"
+    },
+    {
+      "title": "The Plague (novel)",
+      "author": "Albert Camus",
+      "year": 1947.0,
+      "sales_millions": 1947.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.483690"
+    },
+    {
+      "title": "No Longer Human",
+      "author": "Osamu Dazai",
+      "year": 1948.0,
+      "sales_millions": 1948.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.484148"
+    },
+    {
+      "title": "Man's Search for Meaning",
+      "author": "Viktor Frankl",
+      "year": 1946.0,
+      "sales_millions": 1946.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.484583"
+    },
+    {
+      "title": "The Subtle Art of Not Giving a Fuck",
+      "author": "Mark Manson",
+      "year": 2016.0,
+      "sales_millions": 2016.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.485023"
+    },
+    {
+      "title": "Divine Comedy",
+      "author": "Dante Alighieri",
+      "year": NaN,
+      "sales_millions": 1304.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.485439"
+    },
+    {
+      "title": "Hairy Maclary from Donaldson's Dairy",
+      "author": "Lynley Dodd",
+      "year": 1983.0,
+      "sales_millions": 1983.0,
+      "language": "French",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.516862"
+    },
+    {
+      "title": "The Prophet (book)",
+      "author": "Kahlil Gibran",
+      "year": 1923.0,
+      "sales_millions": 1923.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.517542"
+    },
+    {
+      "title": "The Boy in the Striped Pyjamas (novel)",
+      "author": "John Boyne",
+      "year": 2006.0,
+      "sales_millions": 2006.0,
+      "language": "Japanese",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.518213"
+    },
+    {
+      "title": "The Exorcist (novel)",
+      "author": "William Peter Blatty",
+      "year": 1971.0,
+      "sales_millions": 1971.0,
+      "language": "English",
+      "genre": "Horror",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.518862"
+    },
+    {
+      "title": "The Gruffalo",
+      "author": "Julia Donaldson",
+      "year": 1999.0,
+      "sales_millions": 1999.0,
+      "language": "Russian",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.578765"
+    },
+    {
+      "title": "Fifty Shades Darker",
+      "author": "E. L. James",
+      "year": 2012.0,
+      "sales_millions": 2012.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.579642"
+    },
+    {
+      "title": "Tobacco Road (novel)",
+      "author": "Erskine Caldwell",
+      "year": 1932.0,
+      "sales_millions": 1932.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.580351"
+    },
+    {
+      "title": "Ronia, the Robber's Daughter",
+      "author": "Astrid Lindgren",
+      "year": 1981.0,
+      "sales_millions": 1981.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.581061"
+    },
+    {
+      "title": "The Cat in the Hat",
+      "author": "Dr. Seuss",
+      "year": 1957.0,
+      "sales_millions": 1957.0,
+      "language": "English",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.581743"
+    },
+    {
+      "title": "Diana: Her True Story (book)",
+      "author": "Andrew Morton",
+      "year": 1992.0,
+      "sales_millions": 1992.0,
+      "language": "Russian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.582422"
+    },
+    {
+      "title": "The Help",
+      "author": "Kathryn Stockett",
+      "year": 2009.0,
+      "sales_millions": 2009.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.583025"
+    },
+    {
+      "title": "Catch-22",
+      "author": "Joseph Heller",
+      "year": 1961.0,
+      "sales_millions": 22.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.585036"
+    },
+    {
+      "title": "The Stranger (Camus novel)",
+      "author": "Albert Camus",
+      "year": 1942.0,
+      "sales_millions": 1942.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.587358"
+    },
+    {
+      "title": "Eye of the Needle (novel)",
+      "author": "Ken Follett",
+      "year": 1978.0,
+      "sales_millions": 1978.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.588142"
+    },
+    {
+      "title": "The Lovely Bones",
+      "author": "Alice Sebold",
+      "year": 2002.0,
+      "sales_millions": 2002.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.632406"
+    },
+    {
+      "title": "Wild Swans",
+      "author": "Jung Chang",
+      "year": 1992.0,
+      "sales_millions": 1992.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.632989"
+    },
+    {
+      "title": "Santa Evita",
+      "author": "Tomás Eloy Martínez",
+      "year": 1995.0,
+      "sales_millions": 1995.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.633421"
+    },
+    {
+      "title": "Night (memoir)",
+      "author": "Elie Wiesel",
+      "year": 1958.0,
+      "sales_millions": 1958.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.634458"
+    },
+    {
+      "title": "Confucius from the Heart",
+      "author": "Yu Dan",
+      "year": 2006.0,
+      "sales_millions": 2006.0,
+      "language": "French",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.635850"
+    },
+    {
+      "title": "The Total Woman",
+      "author": "Marabel Morgan",
+      "year": 1974.0,
+      "sales_millions": 1974.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.636184"
+    },
+    {
+      "title": "Knowledge-value Revolution",
+      "author": "Taichi Sakaiya",
+      "year": 1985.0,
+      "sales_millions": 1985.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.636450"
+    },
+    {
+      "title": "Xue Muqiao",
+      "author": "Xue Muqiao",
+      "year": 1979.0,
+      "sales_millions": 1979.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.636725"
+    },
+    {
+      "title": "What Color Is Your Parachute?",
+      "author": "Richard Nelson Bolles",
+      "year": 1970.0,
+      "sales_millions": 1970.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.637026"
+    },
+    {
+      "title": "The Dukan Diet",
+      "author": "Pierre Dukan",
+      "year": 2000.0,
+      "sales_millions": 2000.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.637280"
+    },
+    {
+      "title": "The Joy of Sex",
+      "author": "Alex Comfort",
+      "year": 1972.0,
+      "sales_millions": 1972.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.637994"
+    },
+    {
+      "title": "The Gospel According to Peanuts",
+      "author": "Robert L. Short",
+      "year": 1965.0,
+      "sales_millions": 1965.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.638770"
+    },
+    {
+      "title": "Life of Pi",
+      "author": "Yann Martel",
+      "year": 2001.0,
+      "sales_millions": 2001.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.639432"
+    },
+    {
+      "title": "The Front Runner (novel)",
+      "author": "Patricia Nell Warren",
+      "year": 1974.0,
+      "sales_millions": 1974.0,
+      "language": "French",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.639892"
+    },
+    {
+      "title": "The Goal (novel)",
+      "author": "Eliyahu M. Goldratt",
+      "year": 1984.0,
+      "sales_millions": 1984.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.640290"
+    },
+    {
+      "title": "Fahrenheit 451",
+      "author": "Ray Bradbury",
+      "year": 1953.0,
+      "sales_millions": 451.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.643333"
+    },
+    {
+      "title": "Angela's Ashes",
+      "author": "Frank McCourt",
+      "year": 1996.0,
+      "sales_millions": 1996.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.645228"
+    },
+    {
+      "title": "The Story of My Experiments with Truth",
+      "author": "Mohandas Karamchand Gandhi",
+      "year": 1925.0,
+      "sales_millions": 1925.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.645896"
+    },
+    {
+      "title": "Bridget Jones's Diary (novel)",
+      "author": "Helen Fielding",
+      "year": 1996.0,
+      "sales_millions": 1996.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.647517"
+    },
+    {
+      "title": "It Ends with Us",
+      "author": "Colleen Hoover",
+      "year": 2016.0,
+      "sales_millions": 2016.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.648212"
+    },
+    {
+      "title": "Harry Potter",
+      "author": "J. K. Rowling",
+      "year": 1997.0,
+      "sales_millions": 7.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.667487"
+    },
+    {
+      "title": "Goosebumps",
+      "author": "R. L. Stine",
+      "year": 1992.0,
+      "sales_millions": 62.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.668235"
+    },
+    {
+      "title": "Perry Mason",
+      "author": "Erle Stanley Gardner",
+      "year": 1933.0,
+      "sales_millions": 82.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.668933"
+    },
+    {
+      "title": "Diary of a Wimpy Kid (series)",
+      "author": "Jeff Kinney",
+      "year": 2004.0,
+      "sales_millions": 20.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.669840"
+    },
+    {
+      "title": "Berenstain Bears",
+      "author": "Stan and Jan Berenstain",
+      "year": 1962.0,
+      "sales_millions": 428.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.670587"
+    },
+    {
+      "title": "Choose Your Own Adventure",
+      "author": "Various authors",
+      "year": 1979.0,
+      "sales_millions": 185.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.671313"
+    },
+    {
+      "title": "Sweet Valley High",
+      "author": "Francine Pascaland ghostwriters",
+      "year": 1983.0,
+      "sales_millions": 400.0,
+      "language": "French",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.672060"
+    },
+    {
+      "title": "Jack Reacher (book series)",
+      "author": "Lee Child",
+      "year": 1997.0,
+      "sales_millions": 30.0,
+      "language": "Japanese",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.682774"
+    },
+    {
+      "title": "The Railway Series",
+      "author": "Wilbert Awdry,Christopher Awdry, various other authors",
+      "year": 1945.0,
+      "sales_millions": 42.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.683518"
+    },
+    {
+      "title": "Noddy (character)",
+      "author": "Enid Blyton",
+      "year": 1949.0,
+      "sales_millions": 24.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.684260"
+    },
+    {
+      "title": "Nancy Drew",
+      "author": "Various authors asCarolyn Keene",
+      "year": 1930.0,
+      "sales_millions": 175.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.700770"
+    },
+    {
+      "title": "San-Antonio",
+      "author": "Frédéric Dard",
+      "year": 1949.0,
+      "sales_millions": 173.0,
+      "language": "French",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.701506"
+    },
+    {
+      "title": "Robert Langdon (book series)",
+      "author": "Dan Brown",
+      "year": 2000.0,
+      "sales_millions": 6.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.702123"
+    },
+    {
+      "title": "Geronimo Stilton",
+      "author": "Elisabetta Dami",
+      "year": 1997.0,
+      "sales_millions": 200.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.702760"
+    },
+    {
+      "title": "Percy Jackson & the Olympians",
+      "author": "Rick Riordan",
+      "year": 2005.0,
+      "sales_millions": 7.0,
+      "language": "Japanese",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.705178"
+    },
+    {
+      "title": "The Baby-sitters Club",
+      "author": "Ann Martin",
+      "year": 1986.0,
+      "sales_millions": 335.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.706940"
+    },
+    {
+      "title": "American Girl (book series)",
+      "author": "Various authors",
+      "year": 1986.0,
+      "sales_millions": 141.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.712903"
+    },
+    {
+      "title": "Twilight (novel series)",
+      "author": "Stephenie Meyer",
+      "year": 2005.0,
+      "sales_millions": 4.0,
+      "language": "English",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.713715"
+    },
+    {
+      "title": "List of Star Wars books",
+      "author": "Various authors",
+      "year": 1977.0,
+      "sales_millions": 300.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.714457"
+    },
+    {
+      "title": "Little Critter",
+      "author": "Mercer Mayer",
+      "year": 1975.0,
+      "sales_millions": 200.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.715130"
+    },
+    {
+      "title": "Peter Rabbit",
+      "author": "Beatrix Potter",
+      "year": 1902.0,
+      "sales_millions": 6.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.716559"
+    },
+    {
+      "title": "Fifty Shades (novel series)",
+      "author": "E. L. James",
+      "year": 2011.0,
+      "sales_millions": 3.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.718795"
+    },
+    {
+      "title": "Chicken Soup for the Soul",
+      "author": "Jack Canfield,Mark Victor Hansen",
+      "year": 1997.0,
+      "sales_millions": 105.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.719371"
+    },
+    {
+      "title": "Clifford the Big Red Dog",
+      "author": "Norman Bridwell",
+      "year": 1963.0,
+      "sales_millions": 91.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.719932"
+    },
+    {
+      "title": "Frank Merriwell",
+      "author": "Gilbert Patten",
+      "year": 1896.0,
+      "sales_millions": 209.0,
+      "language": "French",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.720434"
+    },
+    {
+      "title": "Dirk Pitt",
+      "author": "Clive Cussler",
+      "year": 1973.0,
+      "sales_millions": 24.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.720849"
+    },
+    {
+      "title": "Musashi (novel)",
+      "author": "Eiji Yoshikawa",
+      "year": 1935.0,
+      "sales_millions": 7.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.721253"
+    },
+    {
+      "title": "The Chronicles of Narnia",
+      "author": "C. S. Lewis",
+      "year": 1950.0,
+      "sales_millions": 7.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.721695"
+    },
+    {
+      "title": "Mr. Men",
+      "author": "Roger Hargreaves,Adam Hargreaves",
+      "year": 1971.0,
+      "sales_millions": 43.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.722204"
+    },
+    {
+      "title": "SAS (novel series)",
+      "author": "Gérard de Villiers",
+      "year": 1965.0,
+      "sales_millions": 200.0,
+      "language": "German",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.722663"
+    },
+    {
+      "title": "The Hunger Games",
+      "author": "Suzanne Collins",
+      "year": 2008.0,
+      "sales_millions": 5.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.723504"
+    },
+    {
+      "title": "James Bond",
+      "author": "Ian Fleming",
+      "year": 1953.0,
+      "sales_millions": 14.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.729636"
+    },
+    {
+      "title": "Martine (book)",
+      "author": "Gilbert Delahaye,Marcel Marlier",
+      "year": 1954.0,
+      "sales_millions": 60.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.730735"
+    },
+    {
+      "title": "Millennium (novel series)",
+      "author": "Stieg Larsson,David Lagercrantz",
+      "year": 2005.0,
+      "sales_millions": 6.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.731551"
+    },
+    {
+      "title": "A Song of Ice and Fire",
+      "author": "George R. R. Martin",
+      "year": 1996.0,
+      "sales_millions": 5.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.735331"
+    },
+    {
+      "title": "The Wheel of Time",
+      "author": "Robert Jordan,Brandon Sanderson",
+      "year": 1990.0,
+      "sales_millions": 15.0,
+      "language": "German",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.735846"
+    },
+    {
+      "title": "Discworld",
+      "author": "Terry Pratchett",
+      "year": 1983.0,
+      "sales_millions": 42.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.736486"
+    },
+    {
+      "title": "Miffy",
+      "author": "Dick Bruna",
+      "year": 1955.0,
+      "sales_millions": 119.0,
+      "language": "Russian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.737010"
+    },
+    {
+      "title": "Alex Cross (novel series)",
+      "author": "James Patterson",
+      "year": 1993.0,
+      "sales_millions": 21.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.737521"
+    },
+    {
+      "title": "Anpanman",
+      "author": "Takashi Yanase",
+      "year": 1973.0,
+      "sales_millions": 150.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.738141"
+    },
+    {
+      "title": "Captain Underpants",
+      "author": "Dav Pilkey",
+      "year": 1997.0,
+      "sales_millions": 12.0,
+      "language": "German",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.738810"
+    },
+    {
+      "title": "Fear Street",
+      "author": "R. L. Stine",
+      "year": 1989.0,
+      "sales_millions": 114.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.739300"
+    },
+    {
+      "title": "Pippi Longstocking",
+      "author": "Astrid Lindgren",
+      "year": 1945.0,
+      "sales_millions": 3.0,
+      "language": "Russian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.739864"
+    },
+    {
+      "title": "The Vampire Chronicles",
+      "author": "Anne Rice",
+      "year": 1976.0,
+      "sales_millions": 13.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.740442"
+    },
+    {
+      "title": "OSS 117",
+      "author": "Jean Bruce",
+      "year": 1949.0,
+      "sales_millions": 117.0,
+      "language": "Russian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.747510"
+    },
+    {
+      "title": "Winnie-the-Pooh",
+      "author": "A. A. Milne",
+      "year": 1926.0,
+      "sales_millions": 2.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.748219"
+    },
+    {
+      "title": "Magic Tree House series",
+      "author": "Mary Pope Osborne",
+      "year": 1992.0,
+      "sales_millions": 56.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.748959"
+    },
+    {
+      "title": "Left Behind (series)",
+      "author": "Tim LaHaye,Jerry B. Jenkins",
+      "year": 1996.0,
+      "sales_millions": 16.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.749681"
+    },
+    {
+      "title": "A Series of Unfortunate Events",
+      "author": "Lemony SnicketakaDaniel Handler",
+      "year": 1999.0,
+      "sales_millions": 13.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.751382"
+    },
+    {
+      "title": "Little House on the Prairie",
+      "author": "Laura Ingalls Wilder",
+      "year": 1932.0,
+      "sales_millions": 12.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.751995"
+    },
+    {
+      "title": "All Creatures Great and Small (franchise)",
+      "author": "Alf Wight, asJames Herriot",
+      "year": 1970.0,
+      "sales_millions": 8.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.752654"
+    },
+    {
+      "title": "The Magic School Bus (book series)",
+      "author": "Joanna Cole",
+      "year": 1986.0,
+      "sales_millions": 131.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.753775"
+    },
+    {
+      "title": "Where's Wally?",
+      "author": "Martin Handford",
+      "year": 1987.0,
+      "sales_millions": 13.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.754469"
+    },
+    {
+      "title": "Men Are from Mars, Women Are from Venus",
+      "author": "John Gray",
+      "year": 1992.0,
+      "sales_millions": 15.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.755154"
+    },
+    {
+      "title": "The Hardy Boys",
+      "author": "Various authors asFranklin W. Dixon",
+      "year": 1927.0,
+      "sales_millions": 190.0,
+      "language": "Arabic",
+      "genre": "Science Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.756322"
+    },
+    {
+      "title": "The Bobbsey Twins",
+      "author": "Various authors asLaura Lee Hope",
+      "year": 1904.0,
+      "sales_millions": 72.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.763253"
+    },
+    {
+      "title": "Tarzan",
+      "author": "Edgar Rice Burroughs",
+      "year": 1914.0,
+      "sales_millions": 26.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.763846"
+    },
+    {
+      "title": "The Shadowhunter Chronicles",
+      "author": "Cassandra Clare",
+      "year": 2007.0,
+      "sales_millions": 17.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.768221"
+    },
+    {
+      "title": "Earth's Children",
+      "author": "Jean M. Auel",
+      "year": 1980.0,
+      "sales_millions": 6.0,
+      "language": "English",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.768675"
+    },
+    {
+      "title": "A Child's First Library of Learning",
+      "author": "Various authors",
+      "year": 1980.0,
+      "sales_millions": 29.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.768944"
+    },
+    {
+      "title": "Junie B. Jones",
+      "author": "Barbara Park",
+      "year": 1992.0,
+      "sales_millions": 30.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.769215"
+    },
+    {
+      "title": "Harry Bosch",
+      "author": "Michael Connelly",
+      "year": 1992.0,
+      "sales_millions": 15.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.769695"
+    },
+    {
+      "title": "Harry Hole",
+      "author": "Jo Nesbø",
+      "year": 1997.0,
+      "sales_millions": 13.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.770121"
+    },
+    {
+      "title": "Warriors (novel series)",
+      "author": "Erin Hunter",
+      "year": 2003.0,
+      "sales_millions": 78.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.770664"
+    },
+    {
+      "title": "Railway Guerilla",
+      "author": "original author:Liu Zhixia",
+      "year": 1955.0,
+      "sales_millions": 10.0,
+      "language": "Chinese",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.771208"
+    },
+    {
+      "title": "Kaiketsu Zorori",
+      "author": "Yutaka Hara",
+      "year": 1987.0,
+      "sales_millions": 60.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.772141"
+    },
+    {
+      "title": "Paddington Bear",
+      "author": "Michael Bond",
+      "year": 1958.0,
+      "sales_millions": 70.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.772762"
+    },
+    {
+      "title": "Animorphs",
+      "author": "K A Applegateand ghostwriters",
+      "year": 1996.0,
+      "sales_millions": 54.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.773572"
+    },
+    {
+      "title": "Divergent trilogy",
+      "author": "Veronica Roth",
+      "year": 2011.0,
+      "sales_millions": 3.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.779893"
+    },
+    {
+      "title": "Nontan",
+      "author": "Sachiko Kiyono",
+      "year": 1976.0,
+      "sales_millions": 40.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.780419"
+    },
+    {
+      "title": "Guin Saga",
+      "author": "Kaoru Kurimoto,Yu Godai",
+      "year": 1979.0,
+      "sales_millions": 149.0,
+      "language": "Russian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.781094"
+    },
+    {
+      "title": "The Inheritance Cycle",
+      "author": "Christopher Paolini",
+      "year": 2002.0,
+      "sales_millions": 5.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.781645"
+    },
+    {
+      "title": "Rich Dad, Poor Dad",
+      "author": "Robert Kiyosaki,Sharon Lechter",
+      "year": 1997.0,
+      "sales_millions": 18.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.782010"
+    },
+    {
+      "title": "Toaru Majutsu no Index",
+      "author": "Kazuma Kamachi",
+      "year": 2004.0,
+      "sales_millions": 46.0,
+      "language": "German",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.782918"
+    },
+    {
+      "title": "徳川家康",
+      "author": "Sōhachi Yamaoka",
+      "year": 1950.0,
+      "sales_millions": 26.0,
+      "language": "Japanese",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.783608"
+    },
+    {
+      "title": "Ramona (novel series)",
+      "author": "Beverly Cleary",
+      "year": 1955.0,
+      "sales_millions": 8.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.784001"
+    },
+    {
+      "title": "The Dark Tower (series)",
+      "author": "Stephen King",
+      "year": 1982.0,
+      "sales_millions": 8.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.784571"
+    },
+    {
+      "title": "Dork Diaries",
+      "author": "Rachel Renée Russell",
+      "year": 2009.0,
+      "sales_millions": 15.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.785314"
+    },
+    {
+      "title": "The Destroyer (novel series)",
+      "author": "Warren MurphyandRichard Sapir, various authors",
+      "year": 1971.0,
+      "sales_millions": 150.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.786006"
+    },
+    {
+      "title": "it:Il grande romanzo di Ramses",
+      "author": "Christian Jacq",
+      "year": 1997.0,
+      "sales_millions": 5.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.786488"
+    },
+    {
+      "title": "Remembrance of Earth's Past",
+      "author": "Liu Cixin",
+      "year": 2008.0,
+      "sales_millions": 3.0,
+      "language": "Arabic",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.788618"
+    },
+    {
+      "title": "三毛猫ホームズシリーズ",
+      "author": "Jirō Akagawa",
+      "year": 1978.0,
+      "sales_millions": 43.0,
+      "language": "Spanish",
+      "genre": "Mystery",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.789130"
+    },
+    {
+      "title": "Curious George",
+      "author": "Hans Augusto ReyandMargret Rey",
+      "year": 1941.0,
+      "sales_millions": 58.0,
+      "language": "Arabic",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.789645"
+    },
+    {
+      "title": "Shannara",
+      "author": "Terry Brooks",
+      "year": 1977.0,
+      "sales_millions": 20.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.790300"
+    },
+    {
+      "title": "Kurt Wallander",
+      "author": "Henning Mankell",
+      "year": 1991.0,
+      "sales_millions": 10.0,
+      "language": "German",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.790687"
+    },
+    {
+      "title": "The Legend of the Ice People",
+      "author": "Margit Sandemo",
+      "year": 1982.0,
+      "sales_millions": 47.0,
+      "language": "English",
+      "genre": "Science Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.795304"
+    },
+    {
+      "title": "The Sword of Truth",
+      "author": "Terry Goodkind",
+      "year": 1998.0,
+      "sales_millions": 21.0,
+      "language": "Russian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.795793"
+    },
+    {
+      "title": "Outlander (book series)",
+      "author": "Diana Gabaldon",
+      "year": 1991.0,
+      "sales_millions": 8.0,
+      "language": "German",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.796254"
+    },
+    {
+      "title": "ズッコケ三人組",
+      "author": "Masamoto Nasu",
+      "year": 1978.0,
+      "sales_millions": 50.0,
+      "language": "Japanese",
+      "genre": "Children",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.796676"
+    },
+    {
+      "title": "Onihei Hankachō",
+      "author": "Shōtarō Ikenami",
+      "year": 1968.0,
+      "sales_millions": 24.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.797156"
+    },
+    {
+      "title": "Brain Quest",
+      "author": "Various authors",
+      "year": 1992.0,
+      "sales_millions": 1992.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.798611"
+    },
+    {
+      "title": "South Beach Diet",
+      "author": "Arthur Agatston",
+      "year": 2003.0,
+      "sales_millions": 6.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.799210"
+    },
+    {
+      "title": "His Dark Materials",
+      "author": "Philip Pullman",
+      "year": 1995.0,
+      "sales_millions": 3.0,
+      "language": "Arabic",
+      "genre": "Fantasy",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.799664"
+    },
+    {
+      "title": "Sword Art Online",
+      "author": "Reki Kawahara",
+      "year": 2009.0,
+      "sales_millions": 27.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.800098"
+    },
+    {
+      "title": "竜馬がゆく",
+      "author": "Ryōtarō Shiba",
+      "year": 1963.0,
+      "sales_millions": 5.0,
+      "language": "Japanese",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.800573"
+    },
+    {
+      "title": "Artemis Fowl (series)",
+      "author": "Eoin Colfer",
+      "year": 2001.0,
+      "sales_millions": 8.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.801027"
+    },
+    {
+      "title": "The Cosmere",
+      "author": "Brandon Sanderson",
+      "year": 2005.0,
+      "sales_millions": 30.0,
+      "language": "German",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.801446"
+    },
+    {
+      "title": "Dune (novel)",
+      "author": "Frank Herbert",
+      "year": 1965.0,
+      "sales_millions": 30.0,
+      "language": "Spanish",
+      "genre": "Fiction",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.801903"
+    },
+    {
+      "title": "I Survived (book series)",
+      "author": "Lauren Tarshis",
+      "year": 2010.0,
+      "sales_millions": 25.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.802316"
+    },
+    {
+      "title": "Découvertes Gallimard",
+      "author": "Various authors",
+      "year": 1986.0,
+      "sales_millions": 700.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.802794"
+    },
+    {
+      "title": "Redwall",
+      "author": "Brian Jacques",
+      "year": 1986.0,
+      "sales_millions": 22.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.803561"
+    },
+    {
+      "title": "Maisy (book series)",
+      "author": "Lucy Cousins",
+      "year": 1990.0,
+      "sales_millions": 23.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.804270"
+    },
+    {
+      "title": "Dragonlance",
+      "author": "Various authors",
+      "year": 1984.0,
+      "sales_millions": 150.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.805097"
+    },
+    {
+      "title": "Genma Taisen",
+      "author": "Kazumasa Hirai",
+      "year": 1979.0,
+      "sales_millions": 20.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.805539"
+    },
+    {
+      "title": "The Gate of Youth",
+      "author": "Hiroyuki Itsuki",
+      "year": 1970.0,
+      "sales_millions": 1970.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.806950"
+    },
+    {
+      "title": "Slayers",
+      "author": "Hajime Kanzaka",
+      "year": 1989.0,
+      "sales_millions": 50.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.811171"
+    },
+    {
+      "title": "The Foundation Trilogy",
+      "author": "Isaac Asimov",
+      "year": 1950.0,
+      "sales_millions": 3.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.812160"
+    },
+    {
+      "title": "Horrible Histories (book series)",
+      "author": "Terry Deary",
+      "year": 1993.0,
+      "sales_millions": 24.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.812829"
+    },
+    {
+      "title": "Rainbow Magic",
+      "author": "Daisy Meadows",
+      "year": 2003.0,
+      "sales_millions": 80.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.813475"
+    },
+    {
+      "title": "Morgan Kane",
+      "author": "Louis Masterson",
+      "year": 1966.0,
+      "sales_millions": 90.0,
+      "language": "",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.814180"
+    },
+    {
+      "title": "The Southern Vampire Mysteries",
+      "author": "Charlaine Harris",
+      "year": 2001.0,
+      "sales_millions": 13.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.815230"
+    },
+    {
+      "title": "Doc Savage",
+      "author": "Lester Dent, various authors",
+      "year": 1933.0,
+      "sales_millions": 203.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.821262"
+    },
+    {
+      "title": "Haruhi Suzumiya",
+      "author": "Nagaru Tanigawa",
+      "year": 2003.0,
+      "sales_millions": 11.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.822248"
+    },
+    {
+      "title": "Kicia Kocia (seria książek)",
+      "author": "Anita Głowińska",
+      "year": 2010.0,
+      "sales_millions": 77.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.823148"
+    },
+    {
+      "title": "Shōwa era",
+      "author": "Tomiyasu Takahara, Various authors",
+      "year": 1975.0,
+      "sales_millions": 100.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.823596"
+    },
+    {
+      "title": "科学のアルバム (Kagaku no album/Science's Album)",
+      "author": "Various authors",
+      "year": 1970.0,
+      "sales_millions": 1970.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.823876"
+    },
+    {
+      "title": "Kenkaku Shōbai",
+      "author": "Shotaro Ikenami",
+      "year": 1972.0,
+      "sales_millions": 18.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.827508"
+    },
+    {
+      "title": "Erast Fandorin",
+      "author": "Boris Akunin",
+      "year": 1998.0,
+      "sales_millions": 12.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.828904"
+    },
+    {
+      "title": "Dragonriders of Pern",
+      "author": "Anne McCaffrey",
+      "year": 1967.0,
+      "sales_millions": 23.0,
+      "language": "German",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.830019"
+    },
+    {
+      "title": "Vampire Hunter D",
+      "author": "Hideyuki Kikuchi",
+      "year": 1983.0,
+      "sales_millions": 39.0,
+      "language": "German",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.831328"
+    },
+    {
+      "title": "The Hitchhiker's Guide to the Galaxy",
+      "author": "Douglas Adams, plus a final book byEoin Colfer",
+      "year": 1979.0,
+      "sales_millions": 6.0,
+      "language": "German",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.832162"
+    },
+    {
+      "title": "ぼくらシリーズ",
+      "author": "Osamu Soda",
+      "year": 1985.0,
+      "sales_millions": 36.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.833298"
+    },
+    {
+      "title": "Bridget Jones",
+      "author": "Helen Fielding",
+      "year": 1996.0,
+      "sales_millions": 3.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.834416"
+    },
+    {
+      "title": "Legend of the Galactic Heroes",
+      "author": "Yoshiki Tanaka",
+      "year": 1982.0,
+      "sales_millions": 14.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.835113"
+    },
+    {
+      "title": "The No. 1 Ladies Detective Agency",
+      "author": "Alexander McCall Smith",
+      "year": 1999.0,
+      "sales_millions": 1.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.835813"
+    },
+    {
+      "title": "Rainbow Fish",
+      "author": "Marcus Pfister",
+      "year": 1992.0,
+      "sales_millions": 1992.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.836450"
+    },
+    {
+      "title": "The Riftwar Cycle",
+      "author": "Raymond E. Feist",
+      "year": 1982.0,
+      "sales_millions": 25.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.837416"
+    },
+    {
+      "title": "Thrawn trilogy",
+      "author": "Timothy Zahn",
+      "year": 1991.0,
+      "sales_millions": 3.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.839464"
+    },
+    {
+      "title": "The Witcher",
+      "author": "Andrzej Sapkowski",
+      "year": 1990.0,
+      "sales_millions": 9.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.849338"
+    },
+    {
+      "title": "14ひきのシリーズ",
+      "author": "Kazuo Iwamura",
+      "year": 1983.0,
+      "sales_millions": 14.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.850669"
+    },
+    {
+      "title": "Xinhua Zidian",
+      "author": "Chief editor: Wei Jiangong",
+      "year": 1957.0,
+      "sales_millions": 1957.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.870628"
+    },
+    {
+      "title": "Scouting for Boys",
+      "author": "Robert Baden-Powell",
+      "year": 1908.0,
+      "sales_millions": 1908.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.871349"
+    },
+    {
+      "title": "The McGuffey Readers",
+      "author": "William Holmes McGuffey",
+      "year": 1853.0,
+      "sales_millions": 1853.0,
+      "language": "German",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.872006"
+    },
+    {
+      "title": "Guinness World Records",
+      "author": "Various authors",
+      "year": 1955.0,
+      "sales_millions": 1955.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.880542"
+    },
+    {
+      "title": "六星占術によるあなたの運命 (Rokusei Senjutsu (Six-Star Astrology) Tells Your Fortune)",
+      "author": "Kazuko HosokiKaori Hosoki",
+      "year": 1986.0,
+      "sales_millions": 1986.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.881968"
+    },
+    {
+      "title": "American Spelling Book",
+      "author": "Noah Webster",
+      "year": 1783.0,
+      "sales_millions": 1783.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.882644"
+    },
+    {
+      "title": "World Almanac",
+      "author": "Various authors",
+      "year": 1868.0,
+      "sales_millions": 1868.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.886489"
+    },
+    {
+      "title": "Betty Crocker Cookbook",
+      "author": "General Mills staff",
+      "year": 1950.0,
+      "sales_millions": 1950.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.887166"
+    },
+    {
+      "title": "Tung Shing",
+      "author": "Choi Park Lai's family, among others",
+      "year": 1891.0,
+      "sales_millions": 1891.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.887809"
+    },
+    {
+      "title": "Webster's Dictionary",
+      "author": "Merriam-Webster",
+      "year": 1898.0,
+      "sales_millions": 1898.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.895463"
+    },
+    {
+      "title": "Roget's Thesaurus",
+      "author": "Peter Mark Roget",
+      "year": 1852.0,
+      "sales_millions": 1852.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.902975"
+    },
+    {
+      "title": "できるシリーズ (Dekiru Series)",
+      "author": "ImpressDekiru Series Editorial Desk",
+      "year": 1994.0,
+      "sales_millions": 1994.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.903762"
+    },
+    {
+      "title": "Better Homes and Gardens New Cook Book",
+      "author": "Various authors",
+      "year": 1930.0,
+      "sales_millions": 1930.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.904458"
+    },
+    {
+      "title": "The Art of Mathematics",
+      "author": "Hong Sung-dae",
+      "year": 1966.0,
+      "sales_millions": 1966.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.905103"
+    },
+    {
+      "title": "Oxford Advanced Learner's Dictionary",
+      "author": "A. S. Hornby",
+      "year": 1948.0,
+      "sales_millions": 1948.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.905760"
+    },
+    {
+      "title": "Michelin Guide",
+      "author": "Various authors",
+      "year": 1900.0,
+      "sales_millions": 1900.0,
+      "language": "French",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.906405"
+    },
+    {
+      "title": "超図解シリーズ (Cho-Zukai series)",
+      "author": "X media",
+      "year": 1996.0,
+      "sales_millions": 1996.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.919406"
+    },
+    {
+      "title": "自由自在",
+      "author": "Various authors",
+      "year": 1953.0,
+      "sales_millions": 1953.0,
+      "language": "Japanese",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.920106"
+    },
+    {
+      "title": "Shin Meikai kokugo jiten",
+      "author": "Tadao Yamada",
+      "year": 1972.0,
+      "sales_millions": 1972.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.920821"
+    },
+    {
+      "title": "English Grammar",
+      "author": "Lindley Murray",
+      "year": 1795.0,
+      "sales_millions": 1795.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.921309"
+    },
+    {
+      "title": "The Joy of Cooking",
+      "author": "Various authors",
+      "year": 1936.0,
+      "sales_millions": 1936.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.929185"
+    },
+    {
+      "title": "スーパーマップル (Super Mapple)",
+      "author": "Various authors",
+      "year": 1991.0,
+      "sales_millions": 1991.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.930208"
+    },
+    {
+      "title": "チャート式",
+      "author": "Various authors",
+      "year": 1927.0,
+      "sales_millions": 1927.0,
+      "language": "Japanese",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.934298"
+    },
+    {
+      "title": "英語基本単語集 (Eigo Kihon Tangoshu) \"Compilation of basic English vocabulary\"",
+      "author": "Yoshio Akao",
+      "year": 1942.0,
+      "sales_millions": 1942.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.935090"
+    },
+    {
+      "title": "Merriam-Webster Pocket Dictionary",
+      "author": "Unknown",
+      "year": 1975.0,
+      "sales_millions": 1975.0,
+      "language": "Arabic",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.936107"
+    },
+    {
+      "title": "試験に出る英単語 (Siken Ni Deru Eitango) \"English vocabulary in examinations\"",
+      "author": "Ichiro Mori",
+      "year": 1967.0,
+      "sales_millions": 1967.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.936808"
+    },
+    {
+      "title": "新英和中辞典 (Shin Eiwa Chu Jiten) \"New English-Japanese Dictionary\"",
+      "author": "Shigeru Takebayashi",
+      "year": 1967.0,
+      "sales_millions": 1967.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.937520"
+    },
+    {
+      "title": "Kōjien",
+      "author": "Izuru Shinmura",
+      "year": 1955.0,
+      "sales_millions": 1955.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.938227"
+    },
+    {
+      "title": "旺文社古語辞典 (Obunsha Kogo Jiten) \"Obunsha Dictionary of Archaisms\"",
+      "author": "Akira Matsumura",
+      "year": 1960.0,
+      "sales_millions": 1960.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.938871"
+    },
+    {
+      "title": "Hammond'sPocket Atlas",
+      "author": "Unknown",
+      "year": 1965.0,
+      "sales_millions": 1965.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.939262"
+    },
+    {
+      "title": "Sanseido Kokugo Jiten",
+      "author": "Kenbō Hidetoshi",
+      "year": 1960.0,
+      "sales_millions": 1960.0,
+      "language": "English",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.939964"
+    },
+    {
+      "title": "家庭に於ける実際的看護の秘訣 (Katei Ni Okeru Jissaiteki Kango No Hiketsu)\"Key to Practical Personal Care at Home\"",
+      "author": "Takichi Tsukuda",
+      "year": 1925.0,
+      "sales_millions": 1925.0,
+      "language": "Italian",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.940877"
+    },
+    {
+      "title": "C程序设计(C Program Design)",
+      "author": "Tan, Haoqiang",
+      "year": 1991.0,
+      "sales_millions": 1991.0,
+      "language": "Spanish",
+      "genre": "",
+      "source": "Wikipedia",
+      "extraction_timestamp": "2026-01-22T22:28:37.950064"
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+title,author,year,sales_millions,language,genre,source,extraction_timestamp
+A Tale of Two Cities,Charles Dickens,1859.0,1859.0,Spanish,Fiction,Wikipedia,2026-01-22T22:28:37.270111
+The Little Prince,Antoine de Saint-Exupéry,1943.0,1943.0,Italian,Fantasy,Wikipedia,2026-01-22T22:28:37.276699
+The Alchemist (novel),Paulo Coelho,1988.0,1988.0,Spanish,Fantasy,Wikipedia,2026-01-22T22:28:37.277259
+Harry Potter and the Philosopher's Stone,J. K. Rowling,1997.0,1997.0,Arabic,Fantasy,Wikipedia,2026-01-22T22:28:37.277726
+And Then There Were None,Agatha Christie,1939.0,1939.0,English,Mystery,Wikipedia,2026-01-22T22:28:37.278148
+Dream of the Red Chamber,Cao Xueqin,1791.0,1791.0,Spanish,,Wikipedia,2026-01-22T22:28:37.278567
+The Hobbit,J. R. R. Tolkien,1937.0,1937.0,Italian,Fiction,Wikipedia,2026-01-22T22:28:37.279053
+Alice's Adventures in Wonderland,Lewis Carroll,1865.0,1865.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.279485
+She: A History of Adventure,H. Rider Haggard,1887.0,1887.0,English,,Wikipedia,2026-01-22T22:28:37.282459
+The Da Vinci Code,Dan Brown,2003.0,2003.0,German,Mystery,Wikipedia,2026-01-22T22:28:37.282928
+Harry Potter and the Chamber of Secrets,J. K. Rowling,1998.0,1998.0,Arabic,Fantasy,Wikipedia,2026-01-22T22:28:37.283372
+The Catcher in the Rye,J. D. Salinger,1951.0,1951.0,English,,Wikipedia,2026-01-22T22:28:37.283773
+Harry Potter and the Prisoner of Azkaban,J. K. Rowling,1999.0,1999.0,Arabic,Fantasy,Wikipedia,2026-01-22T22:28:37.284288
+Harry Potter and the Goblet of Fire,J. K. Rowling,2000.0,2000.0,Arabic,Fantasy,Wikipedia,2026-01-22T22:28:37.284982
+Harry Potter and the Order of the Phoenix,J. K. Rowling,2003.0,2003.0,English,Fantasy,Wikipedia,2026-01-22T22:28:37.285362
+Harry Potter and the Half-Blood Prince,J. K. Rowling,2005.0,2005.0,Arabic,Fantasy,Wikipedia,2026-01-22T22:28:37.285613
+Harry Potter and the Deathly Hallows,J. K. Rowling,2007.0,2007.0,German,Fantasy,Wikipedia,2026-01-22T22:28:37.285863
+The Bridges of Madison County,Robert James Waller,1992.0,1992.0,Spanish,Romance,Wikipedia,2026-01-22T22:28:37.286106
+One Hundred Years of Solitude,Gabriel García Márquez,1967.0,1967.0,English,,Wikipedia,2026-01-22T22:28:37.286963
+Lolita,Vladimir Nabokov,1955.0,1955.0,Italian,Fiction,Wikipedia,2026-01-22T22:28:37.287659
+Heidi,Johanna Spyri,1880.0,1880.0,German,Fiction,Wikipedia,2026-01-22T22:28:37.288384
+The Common Sense Book of Baby and Child Care,Benjamin Spock,1946.0,1946.0,English,,Wikipedia,2026-01-22T22:28:37.288903
+Anne of Green Gables,Lucy Maud Montgomery,1908.0,1908.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.289264
+Black Beauty,Anna Sewell,1877.0,1877.0,English,Children,Wikipedia,2026-01-22T22:28:37.289508
+The Name of the Rose,Umberto Eco,1980.0,1980.0,German,Fiction,Wikipedia,2026-01-22T22:28:37.289759
+The Eagle Has Landed (novel),Jack Higgins,1975.0,1975.0,German,Mystery,Wikipedia,2026-01-22T22:28:37.290014
+Watership Down,Richard Adams,1972.0,1972.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.290315
+Shere Hite,Shere Hite,1976.0,1976.0,Italian,Fiction,Wikipedia,2026-01-22T22:28:37.290563
+Charlotte's Web,E. B. White,1952.0,1952.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.291734
+The Ginger Man,J. P. Donleavy,1955.0,1955.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.293335
+The Purpose Driven Life,Rick Warren,2002.0,2002.0,English,,Wikipedia,2026-01-22T22:28:37.293994
+The Tale of Peter Rabbit,Beatrix Potter,1902.0,1902.0,Italian,Children,Wikipedia,2026-01-22T22:28:37.297282
+Jonathan Livingston Seagull,Richard Bach,1970.0,1970.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.297740
+The Very Hungry Caterpillar,Eric Carle,1969.0,1969.0,Arabic,Children,Wikipedia,2026-01-22T22:28:37.298204
+A Message to Garcia,Elbert Hubbard,1899.0,1899.0,Spanish,,Wikipedia,2026-01-22T22:28:37.298617
+To Kill a Mockingbird,Harper Lee,1960.0,1960.0,Arabic,,Wikipedia,2026-01-22T22:28:37.299012
+Flowers in the Attic,V. C. Andrews,1979.0,1979.0,English,Horror,Wikipedia,2026-01-22T22:28:37.299662
+Cosmos (Carl Sagan book),Carl Sagan,1980.0,1980.0,Arabic,,Wikipedia,2026-01-22T22:28:37.301410
+Sophie's World,Jostein Gaarder,1991.0,1991.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.302651
+Angels & Demons,Dan Brown,2000.0,2000.0,German,Mystery,Wikipedia,2026-01-22T22:28:37.304611
+The Big Book (Alcoholics Anonymous),William Griffith Wilson,1939.0,1939.0,Italian,,Wikipedia,2026-01-22T22:28:37.305932
+Kane and Abel (novel),Jeffrey Archer,1979.0,1979.0,French,Fiction,Wikipedia,2026-01-22T22:28:37.306711
+Fear of Flying (novel),Erica Jong,1973.0,1973.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.307427
+How the Steel Was Tempered,Nikolai Ostrovsky,1932.0,1932.0,Russian,Fiction,Wikipedia,2026-01-22T22:28:37.310761
+War and Peace,Leo Tolstoy,1869.0,1869.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.312312
+The Adventures of Pinocchio,Carlo Collodi,1881.0,1881.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.313157
+The Diary of a Young Girl,Anne Frank,1947.0,1947.0,French,Fiction,Wikipedia,2026-01-22T22:28:37.314506
+Your Erroneous Zones,Wayne Dyer,1976.0,1976.0,Spanish,,Wikipedia,2026-01-22T22:28:37.315390
+The Thorn Birds,Colleen McCullough,1977.0,1977.0,English,,Wikipedia,2026-01-22T22:28:37.317525
+The Kite Runner,Khaled Hosseini,2003.0,2003.0,Italian,Fiction,Wikipedia,2026-01-22T22:28:37.318278
+Valley of the Dolls (novel),Jacqueline Susann,1966.0,1966.0,Japanese,Fiction,Wikipedia,2026-01-22T22:28:37.321218
+How to Win Friends and Influence People,Dale Carnegie,1936.0,1936.0,English,,Wikipedia,2026-01-22T22:28:37.328406
+The Great Gatsby,F. Scott Fitzgerald,1925.0,1925.0,Italian,Fiction,Wikipedia,2026-01-22T22:28:37.329165
+Gone with the Wind (novel),Margaret Mitchell,1936.0,1936.0,Italian,Fiction,Wikipedia,2026-01-22T22:28:37.329794
+Rebecca (novel),Daphne du Maurier,1938.0,1938.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.330261
+The Revolt of Mamie Stover,William Bradford Huie,1951.0,1951.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.330739
+The Girl with the Dragon Tattoo,Stieg Larsson,2005.0,2005.0,Italian,Fiction,Wikipedia,2026-01-22T22:28:37.331177
+The Lost Symbol,Dan Brown,2009.0,2009.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.331745
+The Hunger Games (novel),Suzanne Collins,2008.0,2008.0,Spanish,Fiction,Wikipedia,2026-01-22T22:28:37.333756
+James and the Giant Peach,Roald Dahl,1961.0,1961.0,Spanish,Fiction,Wikipedia,2026-01-22T22:28:37.334484
+Ben-Hur: A Tale of the Christ,Lew Wallace,1880.0,1880.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.335179
+The Young Guard (novel),Alexander Alexandrovich Fadeyev,1945.0,1945.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.336249
+Who Moved My Cheese?,Spencer Johnson,1998.0,1998.0,Spanish,,Wikipedia,2026-01-22T22:28:37.336806
+A Brief History of Time,Stephen Hawking,1988.0,1988.0,English,,Wikipedia,2026-01-22T22:28:37.338576
+Paul et Virginie,Jacques-Henri Bernardin de Saint-Pierre,1788.0,1788.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.339137
+Lust for Life (novel),Irving Stone,1934.0,1934.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.339581
+The Wind in the Willows,Kenneth Grahame,1908.0,1908.0,English,Children,Wikipedia,2026-01-22T22:28:37.347525
+The 7 Habits of Highly Effective People,Stephen R. Covey,1989.0,7.0,Italian,,Wikipedia,2026-01-22T22:28:37.349194
+Totto-Chan: The Little Girl at the Window,Tetsuko Kuroyanagi,1981.0,1981.0,Italian,Fiction,Wikipedia,2026-01-22T22:28:37.350912
+Virgin Soil Upturned (novel),Mikhail Sholokhov,1935.0,1935.0,Portuguese,Fiction,Wikipedia,2026-01-22T22:28:37.351731
+The Celestine Prophecy,James Redfield,1993.0,1993.0,Spanish,Fiction,Wikipedia,2026-01-22T22:28:37.352450
+The Fault in Our Stars,John Green,2012.0,2012.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.353558
+The Girl on the Train (novel),Paula Hawkins,2015.0,2015.0,English,Mystery,Wikipedia,2026-01-22T22:28:37.354482
+The Shack (Young novel),William P. Young,2007.0,2007.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.355028
+Uncle Styopa,Sergey Mikhalkov,1936.0,1936.0,Russian,Children,Wikipedia,2026-01-22T22:28:37.355536
+The Godfather (novel),Mario Puzo,1969.0,1969.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.356083
+Love Story (novel),Erich Segal,1970.0,1970.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.356711
+Catching Fire,Suzanne Collins,2009.0,2009.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.357273
+Mockingjay,Suzanne Collins,2010.0,2010.0,Japanese,Fiction,Wikipedia,2026-01-22T22:28:37.357707
+Kitchen (novel),Banana Yoshimoto,1988.0,1988.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.358703
+Andromeda (novel),Ivan Yefremov,1957.0,1957.0,French,Fiction,Wikipedia,2026-01-22T22:28:37.366408
+Gone Girl (novel),Gillian Flynn,2012.0,2012.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.368424
+The Bermuda Triangle (book),Charles Berlitz,1974.0,1974.0,Spanish,,Wikipedia,2026-01-22T22:28:37.369172
+Things Fall Apart,Chinua Achebe,1958.0,1958.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.371039
+Wolf Totem,Jiang Rong,2004.0,2004.0,Spanish,Fiction,Wikipedia,2026-01-22T22:28:37.372833
+The Happy Hooker,Xaviera Hollander,1971.0,1971.0,German,,Wikipedia,2026-01-22T22:28:37.373607
+Jaws (novel),Peter Benchley,1974.0,1974.0,Japanese,Mystery,Wikipedia,2026-01-22T22:28:37.374338
+Love You Forever,Robert Munsch,1986.0,1986.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.378021
+The Women's Room,Marilyn French,1977.0,1977.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.383352
+What to Expect When You're Expecting,Arlene EisenbergandHeidi Murkoff,1984.0,1984.0,English,,Wikipedia,2026-01-22T22:28:37.386723
+Adventures of Huckleberry Finn,Mark Twain,1885.0,1885.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.387465
+"The Secret Diary of Adrian Mole, Aged 13¾",Sue Townsend,1982.0,1982.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.389841
+Pride and Prejudice,Jane Austen,1813.0,1813.0,German,Fiction,Wikipedia,2026-01-22T22:28:37.401337
+The Kon-Tiki Expedition: By Raft Across the South Seas,Thor Heyerdahl,1950.0,1950.0,English,,Wikipedia,2026-01-22T22:28:37.402151
+The Good Soldier Švejk,Jaroslav Hašek,1923.0,1923.0,Japanese,Fiction,Wikipedia,2026-01-22T22:28:37.402918
+Where the Wild Things Are,Maurice Sendak,1963.0,1963.0,Arabic,Children,Wikipedia,2026-01-22T22:28:37.403661
+The Power of Positive Thinking,Norman Vincent Peale,1952.0,1952.0,Italian,,Wikipedia,2026-01-22T22:28:37.404332
+The Secret (Byrne book),Rhonda Byrne,2006.0,2006.0,English,,Wikipedia,2026-01-22T22:28:37.405060
+Dune (novel),Frank Herbert,1965.0,1965.0,French,Fiction,Wikipedia,2026-01-22T22:28:37.405733
+Charlie and the Chocolate Factory,Roald Dahl,1964.0,1964.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.406379
+The Naked Ape,Desmond Morris,1968.0,1968.0,Spanish,,Wikipedia,2026-01-22T22:28:37.407058
+Kokoro,Natsume Sōseki,1914.0,1914.0,Spanish,Fiction,Wikipedia,2026-01-22T22:28:37.419651
+Where the Crawdads Sing,Delia Owens,2018.0,2018.0,English,Mystery,Wikipedia,2026-01-22T22:28:37.434572
+Follow Your Heart (novel),Susanna Tamaro,1994.0,1994.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.437725
+Matilda (novel),Roald Dahl,1988.0,1988.0,English,Children,Wikipedia,2026-01-22T22:28:37.438625
+The Book Thief (book),Markus Zusak,2005.0,2005.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.439448
+The Horse Whisperer (book),Nicholas Evans,1995.0,1995.0,English,,Wikipedia,2026-01-22T22:28:37.440232
+Goodnight Moon,Margaret Wise Brown,1947.0,1947.0,Arabic,Children,Wikipedia,2026-01-22T22:28:37.440808
+The Neverending Story,Michael Ende,1979.0,1979.0,English,Children,Wikipedia,2026-01-22T22:28:37.445893
+All the Light We Cannot See,Anthony Doerr,2014.0,2014.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.448523
+Fifty Shades of Grey,E. L. James,2011.0,2011.0,Spanish,,Wikipedia,2026-01-22T22:28:37.449791
+The Outsiders (novel),S. E. Hinton,1967.0,1967.0,German,,Wikipedia,2026-01-22T22:28:37.451260
+Guess How Much I Love You,Sam McBratney,1994.0,1994.0,Spanish,,Wikipedia,2026-01-22T22:28:37.454047
+Shōgun (novel),James Clavell,1975.0,1975.0,Spanish,,Wikipedia,2026-01-22T22:28:37.454834
+The Poky Little Puppy,Janette Sebring Lowrey,1942.0,1942.0,Italian,,Wikipedia,2026-01-22T22:28:37.455477
+The Pillars of the Earth,Ken Follett,1989.0,1989.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.456111
+Perfume (novel),Patrick Süskind,1985.0,1985.0,Arabic,,Wikipedia,2026-01-22T22:28:37.456745
+The Grapes of Wrath,John Steinbeck,1939.0,1939.0,Spanish,,Wikipedia,2026-01-22T22:28:37.457381
+The Shadow of the Wind,Carlos Ruiz Zafón,2001.0,2001.0,English,,Wikipedia,2026-01-22T22:28:37.467295
+Interpreter of Maladies,Jhumpa Lahiri,2000.0,2000.0,Spanish,,Wikipedia,2026-01-22T22:28:37.468059
+Becoming (book),Michelle Obama,2018.0,2018.0,English,,Wikipedia,2026-01-22T22:28:37.468763
+The Hitchhiker's Guide to the Galaxy,Douglas Adams,1979.0,1979.0,German,Fiction,Wikipedia,2026-01-22T22:28:37.469250
+Tuesdays with Morrie,Mitch Albom,1997.0,1997.0,Spanish,,Wikipedia,2026-01-22T22:28:37.470102
+God's Little Acre,Erskine Caldwell,1933.0,1933.0,Italian,,Wikipedia,2026-01-22T22:28:37.471171
+A Wrinkle in Time,Madeleine L'Engle,1962.0,1962.0,English,,Wikipedia,2026-01-22T22:28:37.471785
+Long Walk to Freedom,Nelson Mandela,1994.0,1994.0,French,,Wikipedia,2026-01-22T22:28:37.472428
+The Old Man and the Sea,Ernest Hemingway,1952.0,1952.0,Spanish,,Wikipedia,2026-01-22T22:28:37.480083
+Life After Life (1975 book),Raymond Moody,1975.0,1975.0,English,,Wikipedia,2026-01-22T22:28:37.480791
+Momo (novel),Michael Ende,1973.0,1973.0,English,Children,Wikipedia,2026-01-22T22:28:37.481149
+Peyton Place (novel),Grace Metalious,1956.0,1956.0,English,,Wikipedia,2026-01-22T22:28:37.481412
+The Giver,Lois Lowry,1993.0,1993.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.481744
+Me Before You (novel),Jojo Moyes,2012.0,2012.0,Spanish,,Wikipedia,2026-01-22T22:28:37.482019
+Norwegian Wood (novel),Haruki Murakami,1987.0,1987.0,Russian,,Wikipedia,2026-01-22T22:28:37.483180
+The Plague (novel),Albert Camus,1947.0,1947.0,Spanish,,Wikipedia,2026-01-22T22:28:37.483690
+No Longer Human,Osamu Dazai,1948.0,1948.0,Spanish,,Wikipedia,2026-01-22T22:28:37.484148
+Man's Search for Meaning,Viktor Frankl,1946.0,1946.0,English,,Wikipedia,2026-01-22T22:28:37.484583
+The Subtle Art of Not Giving a Fuck,Mark Manson,2016.0,2016.0,Arabic,,Wikipedia,2026-01-22T22:28:37.485023
+Divine Comedy,Dante Alighieri,,1304.0,Italian,,Wikipedia,2026-01-22T22:28:37.485439
+Hairy Maclary from Donaldson's Dairy,Lynley Dodd,1983.0,1983.0,French,Children,Wikipedia,2026-01-22T22:28:37.516862
+The Prophet (book),Kahlil Gibran,1923.0,1923.0,English,,Wikipedia,2026-01-22T22:28:37.517542
+The Boy in the Striped Pyjamas (novel),John Boyne,2006.0,2006.0,Japanese,,Wikipedia,2026-01-22T22:28:37.518213
+The Exorcist (novel),William Peter Blatty,1971.0,1971.0,English,Horror,Wikipedia,2026-01-22T22:28:37.518862
+The Gruffalo,Julia Donaldson,1999.0,1999.0,Russian,Children,Wikipedia,2026-01-22T22:28:37.578765
+Fifty Shades Darker,E. L. James,2012.0,2012.0,Spanish,,Wikipedia,2026-01-22T22:28:37.579642
+Tobacco Road (novel),Erskine Caldwell,1932.0,1932.0,English,,Wikipedia,2026-01-22T22:28:37.580351
+"Ronia, the Robber's Daughter",Astrid Lindgren,1981.0,1981.0,English,,Wikipedia,2026-01-22T22:28:37.581061
+The Cat in the Hat,Dr. Seuss,1957.0,1957.0,English,Children,Wikipedia,2026-01-22T22:28:37.581743
+Diana: Her True Story (book),Andrew Morton,1992.0,1992.0,Russian,,Wikipedia,2026-01-22T22:28:37.582422
+The Help,Kathryn Stockett,2009.0,2009.0,English,,Wikipedia,2026-01-22T22:28:37.583025
+Catch-22,Joseph Heller,1961.0,22.0,English,,Wikipedia,2026-01-22T22:28:37.585036
+The Stranger (Camus novel),Albert Camus,1942.0,1942.0,English,,Wikipedia,2026-01-22T22:28:37.587358
+Eye of the Needle (novel),Ken Follett,1978.0,1978.0,English,,Wikipedia,2026-01-22T22:28:37.588142
+The Lovely Bones,Alice Sebold,2002.0,2002.0,Spanish,,Wikipedia,2026-01-22T22:28:37.632406
+Wild Swans,Jung Chang,1992.0,1992.0,English,,Wikipedia,2026-01-22T22:28:37.632989
+Santa Evita,Tomás Eloy Martínez,1995.0,1995.0,Italian,,Wikipedia,2026-01-22T22:28:37.633421
+Night (memoir),Elie Wiesel,1958.0,1958.0,Spanish,,Wikipedia,2026-01-22T22:28:37.634458
+Confucius from the Heart,Yu Dan,2006.0,2006.0,French,,Wikipedia,2026-01-22T22:28:37.635850
+The Total Woman,Marabel Morgan,1974.0,1974.0,Arabic,,Wikipedia,2026-01-22T22:28:37.636184
+Knowledge-value Revolution,Taichi Sakaiya,1985.0,1985.0,Spanish,,Wikipedia,2026-01-22T22:28:37.636450
+Xue Muqiao,Xue Muqiao,1979.0,1979.0,Spanish,,Wikipedia,2026-01-22T22:28:37.636725
+What Color Is Your Parachute?,Richard Nelson Bolles,1970.0,1970.0,Arabic,,Wikipedia,2026-01-22T22:28:37.637026
+The Dukan Diet,Pierre Dukan,2000.0,2000.0,English,,Wikipedia,2026-01-22T22:28:37.637280
+The Joy of Sex,Alex Comfort,1972.0,1972.0,English,,Wikipedia,2026-01-22T22:28:37.637994
+The Gospel According to Peanuts,Robert L. Short,1965.0,1965.0,English,,Wikipedia,2026-01-22T22:28:37.638770
+Life of Pi,Yann Martel,2001.0,2001.0,Arabic,,Wikipedia,2026-01-22T22:28:37.639432
+The Front Runner (novel),Patricia Nell Warren,1974.0,1974.0,French,,Wikipedia,2026-01-22T22:28:37.639892
+The Goal (novel),Eliyahu M. Goldratt,1984.0,1984.0,English,,Wikipedia,2026-01-22T22:28:37.640290
+Fahrenheit 451,Ray Bradbury,1953.0,451.0,English,,Wikipedia,2026-01-22T22:28:37.643333
+Angela's Ashes,Frank McCourt,1996.0,1996.0,Spanish,,Wikipedia,2026-01-22T22:28:37.645228
+The Story of My Experiments with Truth,Mohandas Karamchand Gandhi,1925.0,1925.0,English,,Wikipedia,2026-01-22T22:28:37.645896
+Bridget Jones's Diary (novel),Helen Fielding,1996.0,1996.0,Spanish,,Wikipedia,2026-01-22T22:28:37.647517
+It Ends with Us,Colleen Hoover,2016.0,2016.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.648212
+Harry Potter,J. K. Rowling,1997.0,7.0,Arabic,,Wikipedia,2026-01-22T22:28:37.667487
+Goosebumps,R. L. Stine,1992.0,62.0,English,,Wikipedia,2026-01-22T22:28:37.668235
+Perry Mason,Erle Stanley Gardner,1933.0,82.0,Arabic,,Wikipedia,2026-01-22T22:28:37.668933
+Diary of a Wimpy Kid (series),Jeff Kinney,2004.0,20.0,Arabic,,Wikipedia,2026-01-22T22:28:37.669840
+Berenstain Bears,Stan and Jan Berenstain,1962.0,428.0,English,,Wikipedia,2026-01-22T22:28:37.670587
+Choose Your Own Adventure,Various authors,1979.0,185.0,English,,Wikipedia,2026-01-22T22:28:37.671313
+Sweet Valley High,Francine Pascaland ghostwriters,1983.0,400.0,French,,Wikipedia,2026-01-22T22:28:37.672060
+Jack Reacher (book series),Lee Child,1997.0,30.0,Japanese,Fiction,Wikipedia,2026-01-22T22:28:37.682774
+The Railway Series,"Wilbert Awdry,Christopher Awdry, various other authors",1945.0,42.0,English,,Wikipedia,2026-01-22T22:28:37.683518
+Noddy (character),Enid Blyton,1949.0,24.0,English,,Wikipedia,2026-01-22T22:28:37.684260
+Nancy Drew,Various authors asCarolyn Keene,1930.0,175.0,English,,Wikipedia,2026-01-22T22:28:37.700770
+San-Antonio,Frédéric Dard,1949.0,173.0,French,,Wikipedia,2026-01-22T22:28:37.701506
+Robert Langdon (book series),Dan Brown,2000.0,6.0,English,,Wikipedia,2026-01-22T22:28:37.702123
+Geronimo Stilton,Elisabetta Dami,1997.0,200.0,Italian,,Wikipedia,2026-01-22T22:28:37.702760
+Percy Jackson & the Olympians,Rick Riordan,2005.0,7.0,Japanese,,Wikipedia,2026-01-22T22:28:37.705178
+The Baby-sitters Club,Ann Martin,1986.0,335.0,Italian,,Wikipedia,2026-01-22T22:28:37.706940
+American Girl (book series),Various authors,1986.0,141.0,Arabic,,Wikipedia,2026-01-22T22:28:37.712903
+Twilight (novel series),Stephenie Meyer,2005.0,4.0,English,Fiction,Wikipedia,2026-01-22T22:28:37.713715
+List of Star Wars books,Various authors,1977.0,300.0,Arabic,,Wikipedia,2026-01-22T22:28:37.714457
+Little Critter,Mercer Mayer,1975.0,200.0,Italian,,Wikipedia,2026-01-22T22:28:37.715130
+Peter Rabbit,Beatrix Potter,1902.0,6.0,Italian,,Wikipedia,2026-01-22T22:28:37.716559
+Fifty Shades (novel series),E. L. James,2011.0,3.0,Spanish,,Wikipedia,2026-01-22T22:28:37.718795
+Chicken Soup for the Soul,"Jack Canfield,Mark Victor Hansen",1997.0,105.0,English,,Wikipedia,2026-01-22T22:28:37.719371
+Clifford the Big Red Dog,Norman Bridwell,1963.0,91.0,English,,Wikipedia,2026-01-22T22:28:37.719932
+Frank Merriwell,Gilbert Patten,1896.0,209.0,French,,Wikipedia,2026-01-22T22:28:37.720434
+Dirk Pitt,Clive Cussler,1973.0,24.0,Italian,,Wikipedia,2026-01-22T22:28:37.720849
+Musashi (novel),Eiji Yoshikawa,1935.0,7.0,Spanish,,Wikipedia,2026-01-22T22:28:37.721253
+The Chronicles of Narnia,C. S. Lewis,1950.0,7.0,Spanish,,Wikipedia,2026-01-22T22:28:37.721695
+Mr. Men,"Roger Hargreaves,Adam Hargreaves",1971.0,43.0,English,,Wikipedia,2026-01-22T22:28:37.722204
+SAS (novel series),Gérard de Villiers,1965.0,200.0,German,,Wikipedia,2026-01-22T22:28:37.722663
+The Hunger Games,Suzanne Collins,2008.0,5.0,Spanish,,Wikipedia,2026-01-22T22:28:37.723504
+James Bond,Ian Fleming,1953.0,14.0,Spanish,,Wikipedia,2026-01-22T22:28:37.729636
+Martine (book),"Gilbert Delahaye,Marcel Marlier",1954.0,60.0,Arabic,,Wikipedia,2026-01-22T22:28:37.730735
+Millennium (novel series),"Stieg Larsson,David Lagercrantz",2005.0,6.0,English,,Wikipedia,2026-01-22T22:28:37.731551
+A Song of Ice and Fire,George R. R. Martin,1996.0,5.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.735331
+The Wheel of Time,"Robert Jordan,Brandon Sanderson",1990.0,15.0,German,,Wikipedia,2026-01-22T22:28:37.735846
+Discworld,Terry Pratchett,1983.0,42.0,English,,Wikipedia,2026-01-22T22:28:37.736486
+Miffy,Dick Bruna,1955.0,119.0,Russian,,Wikipedia,2026-01-22T22:28:37.737010
+Alex Cross (novel series),James Patterson,1993.0,21.0,Spanish,,Wikipedia,2026-01-22T22:28:37.737521
+Anpanman,Takashi Yanase,1973.0,150.0,Spanish,,Wikipedia,2026-01-22T22:28:37.738141
+Captain Underpants,Dav Pilkey,1997.0,12.0,German,,Wikipedia,2026-01-22T22:28:37.738810
+Fear Street,R. L. Stine,1989.0,114.0,Arabic,,Wikipedia,2026-01-22T22:28:37.739300
+Pippi Longstocking,Astrid Lindgren,1945.0,3.0,Russian,,Wikipedia,2026-01-22T22:28:37.739864
+The Vampire Chronicles,Anne Rice,1976.0,13.0,Spanish,,Wikipedia,2026-01-22T22:28:37.740442
+OSS 117,Jean Bruce,1949.0,117.0,Russian,,Wikipedia,2026-01-22T22:28:37.747510
+Winnie-the-Pooh,A. A. Milne,1926.0,2.0,English,,Wikipedia,2026-01-22T22:28:37.748219
+Magic Tree House series,Mary Pope Osborne,1992.0,56.0,Spanish,,Wikipedia,2026-01-22T22:28:37.748959
+Left Behind (series),"Tim LaHaye,Jerry B. Jenkins",1996.0,16.0,English,,Wikipedia,2026-01-22T22:28:37.749681
+A Series of Unfortunate Events,Lemony SnicketakaDaniel Handler,1999.0,13.0,English,,Wikipedia,2026-01-22T22:28:37.751382
+Little House on the Prairie,Laura Ingalls Wilder,1932.0,12.0,Italian,,Wikipedia,2026-01-22T22:28:37.751995
+All Creatures Great and Small (franchise),"Alf Wight, asJames Herriot",1970.0,8.0,Spanish,,Wikipedia,2026-01-22T22:28:37.752654
+The Magic School Bus (book series),Joanna Cole,1986.0,131.0,English,,Wikipedia,2026-01-22T22:28:37.753775
+Where's Wally?,Martin Handford,1987.0,13.0,Arabic,,Wikipedia,2026-01-22T22:28:37.754469
+"Men Are from Mars, Women Are from Venus",John Gray,1992.0,15.0,English,,Wikipedia,2026-01-22T22:28:37.755154
+The Hardy Boys,Various authors asFranklin W. Dixon,1927.0,190.0,Arabic,Science Fiction,Wikipedia,2026-01-22T22:28:37.756322
+The Bobbsey Twins,Various authors asLaura Lee Hope,1904.0,72.0,Arabic,,Wikipedia,2026-01-22T22:28:37.763253
+Tarzan,Edgar Rice Burroughs,1914.0,26.0,Arabic,,Wikipedia,2026-01-22T22:28:37.763846
+The Shadowhunter Chronicles,Cassandra Clare,2007.0,17.0,Spanish,,Wikipedia,2026-01-22T22:28:37.768221
+Earth's Children,Jean M. Auel,1980.0,6.0,English,Children,Wikipedia,2026-01-22T22:28:37.768675
+A Child's First Library of Learning,Various authors,1980.0,29.0,Arabic,,Wikipedia,2026-01-22T22:28:37.768944
+Junie B. Jones,Barbara Park,1992.0,30.0,Spanish,,Wikipedia,2026-01-22T22:28:37.769215
+Harry Bosch,Michael Connelly,1992.0,15.0,Arabic,,Wikipedia,2026-01-22T22:28:37.769695
+Harry Hole,Jo Nesbø,1997.0,13.0,Arabic,,Wikipedia,2026-01-22T22:28:37.770121
+Warriors (novel series),Erin Hunter,2003.0,78.0,Arabic,,Wikipedia,2026-01-22T22:28:37.770664
+Railway Guerilla,original author:Liu Zhixia,1955.0,10.0,Chinese,,Wikipedia,2026-01-22T22:28:37.771208
+Kaiketsu Zorori,Yutaka Hara,1987.0,60.0,Arabic,,Wikipedia,2026-01-22T22:28:37.772141
+Paddington Bear,Michael Bond,1958.0,70.0,Arabic,,Wikipedia,2026-01-22T22:28:37.772762
+Animorphs,K A Applegateand ghostwriters,1996.0,54.0,Italian,,Wikipedia,2026-01-22T22:28:37.773572
+Divergent trilogy,Veronica Roth,2011.0,3.0,English,,Wikipedia,2026-01-22T22:28:37.779893
+Nontan,Sachiko Kiyono,1976.0,40.0,Spanish,,Wikipedia,2026-01-22T22:28:37.780419
+Guin Saga,"Kaoru Kurimoto,Yu Godai",1979.0,149.0,Russian,,Wikipedia,2026-01-22T22:28:37.781094
+The Inheritance Cycle,Christopher Paolini,2002.0,5.0,Italian,,Wikipedia,2026-01-22T22:28:37.781645
+"Rich Dad, Poor Dad","Robert Kiyosaki,Sharon Lechter",1997.0,18.0,Arabic,,Wikipedia,2026-01-22T22:28:37.782010
+Toaru Majutsu no Index,Kazuma Kamachi,2004.0,46.0,German,,Wikipedia,2026-01-22T22:28:37.782918
+徳川家康,Sōhachi Yamaoka,1950.0,26.0,Japanese,,Wikipedia,2026-01-22T22:28:37.783608
+Ramona (novel series),Beverly Cleary,1955.0,8.0,Arabic,,Wikipedia,2026-01-22T22:28:37.784001
+The Dark Tower (series),Stephen King,1982.0,8.0,Arabic,,Wikipedia,2026-01-22T22:28:37.784571
+Dork Diaries,Rachel Renée Russell,2009.0,15.0,Spanish,,Wikipedia,2026-01-22T22:28:37.785314
+The Destroyer (novel series),"Warren MurphyandRichard Sapir, various authors",1971.0,150.0,Spanish,,Wikipedia,2026-01-22T22:28:37.786006
+it:Il grande romanzo di Ramses,Christian Jacq,1997.0,5.0,Spanish,,Wikipedia,2026-01-22T22:28:37.786488
+Remembrance of Earth's Past,Liu Cixin,2008.0,3.0,Arabic,Fiction,Wikipedia,2026-01-22T22:28:37.788618
+三毛猫ホームズシリーズ,Jirō Akagawa,1978.0,43.0,Spanish,Mystery,Wikipedia,2026-01-22T22:28:37.789130
+Curious George,Hans Augusto ReyandMargret Rey,1941.0,58.0,Arabic,Children,Wikipedia,2026-01-22T22:28:37.789645
+Shannara,Terry Brooks,1977.0,20.0,Arabic,,Wikipedia,2026-01-22T22:28:37.790300
+Kurt Wallander,Henning Mankell,1991.0,10.0,German,,Wikipedia,2026-01-22T22:28:37.790687
+The Legend of the Ice People,Margit Sandemo,1982.0,47.0,English,Science Fiction,Wikipedia,2026-01-22T22:28:37.795304
+The Sword of Truth,Terry Goodkind,1998.0,21.0,Russian,,Wikipedia,2026-01-22T22:28:37.795793
+Outlander (book series),Diana Gabaldon,1991.0,8.0,German,,Wikipedia,2026-01-22T22:28:37.796254
+ズッコケ三人組,Masamoto Nasu,1978.0,50.0,Japanese,Children,Wikipedia,2026-01-22T22:28:37.796676
+Onihei Hankachō,Shōtarō Ikenami,1968.0,24.0,English,,Wikipedia,2026-01-22T22:28:37.797156
+Brain Quest,Various authors,1992.0,1992.0,Spanish,,Wikipedia,2026-01-22T22:28:37.798611
+South Beach Diet,Arthur Agatston,2003.0,6.0,Arabic,,Wikipedia,2026-01-22T22:28:37.799210
+His Dark Materials,Philip Pullman,1995.0,3.0,Arabic,Fantasy,Wikipedia,2026-01-22T22:28:37.799664
+Sword Art Online,Reki Kawahara,2009.0,27.0,Arabic,,Wikipedia,2026-01-22T22:28:37.800098
+竜馬がゆく,Ryōtarō Shiba,1963.0,5.0,Japanese,,Wikipedia,2026-01-22T22:28:37.800573
+Artemis Fowl (series),Eoin Colfer,2001.0,8.0,Arabic,,Wikipedia,2026-01-22T22:28:37.801027
+The Cosmere,Brandon Sanderson,2005.0,30.0,German,,Wikipedia,2026-01-22T22:28:37.801446
+Dune (novel),Frank Herbert,1965.0,30.0,Spanish,Fiction,Wikipedia,2026-01-22T22:28:37.801903
+I Survived (book series),Lauren Tarshis,2010.0,25.0,English,,Wikipedia,2026-01-22T22:28:37.802316
+Découvertes Gallimard,Various authors,1986.0,700.0,Spanish,,Wikipedia,2026-01-22T22:28:37.802794
+Redwall,Brian Jacques,1986.0,22.0,Spanish,,Wikipedia,2026-01-22T22:28:37.803561
+Maisy (book series),Lucy Cousins,1990.0,23.0,English,,Wikipedia,2026-01-22T22:28:37.804270
+Dragonlance,Various authors,1984.0,150.0,Arabic,,Wikipedia,2026-01-22T22:28:37.805097
+Genma Taisen,Kazumasa Hirai,1979.0,20.0,English,,Wikipedia,2026-01-22T22:28:37.805539
+The Gate of Youth,Hiroyuki Itsuki,1970.0,1970.0,Italian,,Wikipedia,2026-01-22T22:28:37.806950
+Slayers,Hajime Kanzaka,1989.0,50.0,Spanish,,Wikipedia,2026-01-22T22:28:37.811171
+The Foundation Trilogy,Isaac Asimov,1950.0,3.0,English,,Wikipedia,2026-01-22T22:28:37.812160
+Horrible Histories (book series),Terry Deary,1993.0,24.0,Spanish,,Wikipedia,2026-01-22T22:28:37.812829
+Rainbow Magic,Daisy Meadows,2003.0,80.0,English,,Wikipedia,2026-01-22T22:28:37.813475
+Morgan Kane,Louis Masterson,1966.0,90.0,,,Wikipedia,2026-01-22T22:28:37.814180
+The Southern Vampire Mysteries,Charlaine Harris,2001.0,13.0,Spanish,,Wikipedia,2026-01-22T22:28:37.815230
+Doc Savage,"Lester Dent, various authors",1933.0,203.0,English,,Wikipedia,2026-01-22T22:28:37.821262
+Haruhi Suzumiya,Nagaru Tanigawa,2003.0,11.0,Spanish,,Wikipedia,2026-01-22T22:28:37.822248
+Kicia Kocia (seria książek),Anita Głowińska,2010.0,77.0,Italian,,Wikipedia,2026-01-22T22:28:37.823148
+Shōwa era,"Tomiyasu Takahara, Various authors",1975.0,100.0,Arabic,,Wikipedia,2026-01-22T22:28:37.823596
+科学のアルバム (Kagaku no album/Science's Album),Various authors,1970.0,1970.0,English,,Wikipedia,2026-01-22T22:28:37.823876
+Kenkaku Shōbai,Shotaro Ikenami,1972.0,18.0,English,,Wikipedia,2026-01-22T22:28:37.827508
+Erast Fandorin,Boris Akunin,1998.0,12.0,Spanish,,Wikipedia,2026-01-22T22:28:37.828904
+Dragonriders of Pern,Anne McCaffrey,1967.0,23.0,German,,Wikipedia,2026-01-22T22:28:37.830019
+Vampire Hunter D,Hideyuki Kikuchi,1983.0,39.0,German,,Wikipedia,2026-01-22T22:28:37.831328
+The Hitchhiker's Guide to the Galaxy,"Douglas Adams, plus a final book byEoin Colfer",1979.0,6.0,German,,Wikipedia,2026-01-22T22:28:37.832162
+ぼくらシリーズ,Osamu Soda,1985.0,36.0,Spanish,,Wikipedia,2026-01-22T22:28:37.833298
+Bridget Jones,Helen Fielding,1996.0,3.0,Spanish,,Wikipedia,2026-01-22T22:28:37.834416
+Legend of the Galactic Heroes,Yoshiki Tanaka,1982.0,14.0,English,,Wikipedia,2026-01-22T22:28:37.835113
+The No. 1 Ladies Detective Agency,Alexander McCall Smith,1999.0,1.0,English,,Wikipedia,2026-01-22T22:28:37.835813
+Rainbow Fish,Marcus Pfister,1992.0,1992.0,English,,Wikipedia,2026-01-22T22:28:37.836450
+The Riftwar Cycle,Raymond E. Feist,1982.0,25.0,Arabic,,Wikipedia,2026-01-22T22:28:37.837416
+Thrawn trilogy,Timothy Zahn,1991.0,3.0,English,,Wikipedia,2026-01-22T22:28:37.839464
+The Witcher,Andrzej Sapkowski,1990.0,9.0,Italian,,Wikipedia,2026-01-22T22:28:37.849338
+14ひきのシリーズ,Kazuo Iwamura,1983.0,14.0,English,,Wikipedia,2026-01-22T22:28:37.850669
+Xinhua Zidian,Chief editor: Wei Jiangong,1957.0,1957.0,Arabic,,Wikipedia,2026-01-22T22:28:37.870628
+Scouting for Boys,Robert Baden-Powell,1908.0,1908.0,English,,Wikipedia,2026-01-22T22:28:37.871349
+The McGuffey Readers,William Holmes McGuffey,1853.0,1853.0,German,,Wikipedia,2026-01-22T22:28:37.872006
+Guinness World Records,Various authors,1955.0,1955.0,Spanish,,Wikipedia,2026-01-22T22:28:37.880542
+六星占術によるあなたの運命 (Rokusei Senjutsu (Six-Star Astrology) Tells Your Fortune),Kazuko HosokiKaori Hosoki,1986.0,1986.0,English,,Wikipedia,2026-01-22T22:28:37.881968
+American Spelling Book,Noah Webster,1783.0,1783.0,Arabic,,Wikipedia,2026-01-22T22:28:37.882644
+World Almanac,Various authors,1868.0,1868.0,Arabic,,Wikipedia,2026-01-22T22:28:37.886489
+Betty Crocker Cookbook,General Mills staff,1950.0,1950.0,English,,Wikipedia,2026-01-22T22:28:37.887166
+Tung Shing,"Choi Park Lai's family, among others",1891.0,1891.0,Spanish,,Wikipedia,2026-01-22T22:28:37.887809
+Webster's Dictionary,Merriam-Webster,1898.0,1898.0,Arabic,,Wikipedia,2026-01-22T22:28:37.895463
+Roget's Thesaurus,Peter Mark Roget,1852.0,1852.0,Spanish,,Wikipedia,2026-01-22T22:28:37.902975
+できるシリーズ (Dekiru Series),ImpressDekiru Series Editorial Desk,1994.0,1994.0,Spanish,,Wikipedia,2026-01-22T22:28:37.903762
+Better Homes and Gardens New Cook Book,Various authors,1930.0,1930.0,English,,Wikipedia,2026-01-22T22:28:37.904458
+The Art of Mathematics,Hong Sung-dae,1966.0,1966.0,Arabic,,Wikipedia,2026-01-22T22:28:37.905103
+Oxford Advanced Learner's Dictionary,A. S. Hornby,1948.0,1948.0,Arabic,,Wikipedia,2026-01-22T22:28:37.905760
+Michelin Guide,Various authors,1900.0,1900.0,French,,Wikipedia,2026-01-22T22:28:37.906405
+超図解シリーズ (Cho-Zukai series),X media,1996.0,1996.0,Spanish,,Wikipedia,2026-01-22T22:28:37.919406
+自由自在,Various authors,1953.0,1953.0,Japanese,,Wikipedia,2026-01-22T22:28:37.920106
+Shin Meikai kokugo jiten,Tadao Yamada,1972.0,1972.0,English,,Wikipedia,2026-01-22T22:28:37.920821
+English Grammar,Lindley Murray,1795.0,1795.0,English,,Wikipedia,2026-01-22T22:28:37.921309
+The Joy of Cooking,Various authors,1936.0,1936.0,Arabic,,Wikipedia,2026-01-22T22:28:37.929185
+スーパーマップル (Super Mapple),Various authors,1991.0,1991.0,Arabic,,Wikipedia,2026-01-22T22:28:37.930208
+チャート式,Various authors,1927.0,1927.0,Japanese,,Wikipedia,2026-01-22T22:28:37.934298
+"英語基本単語集 (Eigo Kihon Tangoshu) ""Compilation of basic English vocabulary""",Yoshio Akao,1942.0,1942.0,English,,Wikipedia,2026-01-22T22:28:37.935090
+Merriam-Webster Pocket Dictionary,Unknown,1975.0,1975.0,Arabic,,Wikipedia,2026-01-22T22:28:37.936107
+"試験に出る英単語 (Siken Ni Deru Eitango) ""English vocabulary in examinations""",Ichiro Mori,1967.0,1967.0,English,,Wikipedia,2026-01-22T22:28:37.936808
+"新英和中辞典 (Shin Eiwa Chu Jiten) ""New English-Japanese Dictionary""",Shigeru Takebayashi,1967.0,1967.0,English,,Wikipedia,2026-01-22T22:28:37.937520
+Kōjien,Izuru Shinmura,1955.0,1955.0,English,,Wikipedia,2026-01-22T22:28:37.938227
+"旺文社古語辞典 (Obunsha Kogo Jiten) ""Obunsha Dictionary of Archaisms""",Akira Matsumura,1960.0,1960.0,English,,Wikipedia,2026-01-22T22:28:37.938871
+Hammond'sPocket Atlas,Unknown,1965.0,1965.0,English,,Wikipedia,2026-01-22T22:28:37.939262
+Sanseido Kokugo Jiten,Kenbō Hidetoshi,1960.0,1960.0,English,,Wikipedia,2026-01-22T22:28:37.939964
+"家庭に於ける実際的看護の秘訣 (Katei Ni Okeru Jissaiteki Kango No Hiketsu)""Key to Practical Personal Care at Home""",Takichi Tsukuda,1925.0,1925.0,Italian,,Wikipedia,2026-01-22T22:28:37.940877
+C程序设计(C Program Design),"Tan, Haoqiang",1991.0,1991.0,Spanish,,Wikipedia,2026-01-22T22:28:37.950064
